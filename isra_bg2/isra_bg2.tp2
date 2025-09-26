@@ -61,6 +61,10 @@ LANGUAGE ~English~
          ~english~
          ~isra_bg2/translations/english/setup.tra~
 
+LANGUAGE ~French (traduit par Streen)~
+         ~french~
+         ~isra_bg2/translations/french/setup.tra~ 
+		 
 
 /* =============== *
  *  Isra for BGII  *

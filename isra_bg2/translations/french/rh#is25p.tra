@@ -1,0 +1,12 @@
+@0    = ~Tu souhaites vraiment que je quitte le groupe, <CHARNAME> ?~
+@1    = ~Pour le moment, oui.~
+@2    = ~Désolé, non. Je préfère ne pas le faire.~ ~Désolée, non. Je préfère ne pas le faire.~
+@3    = ~Je vois. Si tu changes d'avis, je m'attends à ce que tu puisses me trouver quelque part dans Saradush~
+@4    = ~Je vois. Si tu changes d'avis, je m'attends à ce que tu puisses me trouver quelque part dans Amkethran.~
+@5    = ~Je vois. Ne t’absente pas trop longtemps, mon seigneur.~ ~Je vois. Ne t’absente pas trop longtemps, ma dame.~
+@6    = ~Très bien. Je suis heureuse de l'entendre.~
+@7    = ~Bonjour, <CHARNAME>. C'est un plaisir de te revoir.~
+@8    = ~Voudrais-tu que je rejoigne le groupe à nouveau ?~
+@9    = ~Bonjour, Isra. Je voulais juste savoir comment tu allais.~
+@10   = ~Certainement mon seigneur.~ ~Certainement ma dame.~
+@11   = ~Je pourrais certainement aller mieux.~

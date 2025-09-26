@@ -1,0 +1,246 @@
+/* -------- *
+ *  Adrian  *
+ * -------- */
+@0    = ~C’est un style de vie plutôt étrange pour une Sunite, n'est-ce pas ? C'est un miracle que vous puissiez vivre si loin de vos salles de fête.~
+@1    = ~Je ne peux m'empêcher de soupçonner que vous les connaissez bien mieux que moi.~
+@2    = ~Vous pourriez être surprise. Vos temples sembiens sont assez charmants, je vous l'accorde, mais j'ai toujours trouvé les divertissements un peu trop... fades et sans inspiration à mon goût.~
+@3    = ~Je frémis à l'idée d'imaginer ce que vous pourriez considérer comme inspiré.~
+@4    = ~Oui... oui, vous le feriez probablement.~
+@5    = ~Est-ce que tout cela a un sens, Adrian ?~
+@6    = ~Pas vraiment, non. Vous avez toujours semblé si friande de conversation, cependant...~
+@7    = ~De conversation agréable, oui. J'ai bien peur que cela ne vous disqualifie.~
+@8    = ~Ha ! Eh bien, faites comme vous voulez.~
+@9    = ~Une autre bouteille ? Combien de notre or avez-vous gaspillé cette fois?~
+@10   = ~Le jour où vous renoncerez enfin à vos parfums, vous pourrez me faire la leçon sur le vin, Sunite.~
+@11   = ~Mes parfums ne risquent pas de nous faire tous mourir.~
+@12   = ~Mon vin non plus. Je vous assure, je ne l'ai pas empoisonné. Ce serait un complot d'assassinat spectaculaire dans votre cas, de toute façon. J'ai entendu dire que vous étiez immunisée contre lui.~
+@13   = ~... C'est de mauvais goût, Adrian.~
+@14   = ~Hmm. Je devrais peut-être m'estimer heureux que vous ayez pris cela pour une plaisanterie. Je n'en étais pas tout à fait certain.~
+@15   = ~Je ne vous crois pas complètement fou. Votre situation est bien trop désespérée pour que vous risquiez de nuire à ceux qui sont prêts à vous aider. Acceptez cela comme vous le souhaitez.~
+@16   = ~C’est raisonnable. Et moi qui pensais que vous étiez tenue par l'honneur d'éviter le pragmatisme à tout prix.~
+@17   = ~Avez-vous terminé ?~
+@18   = ~Oh, je suppose que oui. Pour le moment, du moins.~
+@19   = ~Vous savez, il y a des endroits bien pires qu'une prison amnienne.~
+@20   = ~J'en suis consciente, oui.~
+@21   = ~Le jeu auquel jouait votre sœur, Isra… ce n'est pas un monde pour une amatrice, et elle totalement. Vous lui avez probablement rendu service.~
+@22   = ~Je ne m'attendais pas à de la sympathie, indirecte ou autre, de votre part.~
+@23   = ~J'essaie de ne pas être prévisible.~
+@24   = ~Non, j'imagine que non. Merci quand même.~
+@25   = ~Pour un membre d'un ordre aussi obsédé par la courtoisie, vous en manquez étonnamment aujourd’hui, ma dame.~
+@26   = ~Je vous demande pardon ?~
+@27   = ~Vous me fixez. Si mes cheveux ont besoin d'être mieux coiffés... eh bien, nous n'avons pas tous la chance d'avoir le talent d'une Sunite pour ce genre de choses.~
+@28   = ~Vos cheveux sont beaux. Votre attitude, en revanche...~
+@29   = ~Je ne vous comprends pas du tout.~
+@30   = ~Vous perdriez probablement la faveur de votre déesse si vous le faisiez.~
+@31   = ~Je n'y crois pas. J'ai vu de la gentillesse de votre part. Plus d'une fois.~
+@32   = ~Vous êtes idiote de prendre tout ce que je dis ou fais au pied de la lettre.~
+@33   = ~Peut-être, mais d'après mon expérience, ce qui se cache à l'intérieur finit généralement par remonter à la surface.~
+@34   = ~Hé. Et les gens se demandent pourquoi les Sunites se laissent si souvent tromper par un beau visage.~
+@35   = ~Ne vous flattez pas.~
+@36   = ~Attention, Isra. C'était presque impoli.~
+@37   = ~Je suis sûre que vous y êtes habitué maintenant.~
+@38   = ~Vous n’avez pas besoin de regarder le ciel d'un mauvais œil, Adrian. Le temps n'est pas aussi mauvais que celui dont nous disposons.~
+@39   = ~Dit la Calishite.~
+@40   = ~Je suis surpris que vous n'ayez pas encore inventé un sort pour combattre la chaleur.~
+@41   = ~Hmm, si je pouvais trouver le temps, peut-être.~
+@42   = ~Je suis sûre que vous le pourriez. Ce serait une utilisation de votre temps bien plus productive que ce vin elfique que vous appréciez tant. Et les livres de nécromancie.~
+@43   = ~Hé. Et nous étions là, en train d'avoir une conversation presque agréable, pour une fois.~
+
+
+/* ---------------- *
+ *  Kulyok's Coran  *
+ * ---------------- */
+@44   = ~Et me voilà de nouveau à court vin elfique. Juste au moment où un autre vieux visage apparaît. Mais pardon, madame : le vôtre est magnifique, et quand je dis « vieux », je ne sous-entends en aucun cas des rides ou quoi que ce soit de ce genre. …Par Hanali, je creuse ma propre tombe, n'est-ce pas ?~
+@45   = ~Un peu, peut-être, mais continuez. Je suis curieuse de savoir comment vous allez vous en sortir.~
+@46   = ~Croyez-moi, je suis sur le qui-vive. Une bouteille de vin elfique *serait* bien pratique, sauf que je n'ai plus d'argent, et naturellement, vous, un glorieuse paladine de Sunie, vous opposeriez aux moyens plus… obscurs d'obtenir ledit argent. Et ma tombe vient de s'enfoncer de soixante centimètres.~
+@47   = ~Vous pourriez toujours arrêter de creuser.~
+@48   = ~Et la boucler ? S'il vous plaît, madame, pour qui me prenez-vous ? Si nous étions à Suldanessellar, la ville verte et sauvage de ma naissance, je vous tiendrais éveillée du crépuscule à l'aube avec les histoires les plus captivantes, et peut-être même plus ! En fait… si jamais nous revenons, considérez cela comme une promesse.~
+@49   = ~Et ça suffit, je crois.~
+@50   = ~Coran, pourquoi es-tu revenu sur la Côte des Épées ?~
+@51   = ~De mes voyages téthyriens avec Safana, tu veux dire ? Oh, c'est une vieille histoire : une femme m'a échangé contre un autre. Échangé, probablement : l'or a toujours été le premier amour de ma chère Safana.~
+@52   = ~Mais cette histoire ne t’est-elle pas familière ? Ta propre sœur, Rana, et son malheureux mari, n'est-ce pas ? Pwent, ou comment s'appelle-t-il ?~
+@53   = ~Quentin, et ma sœur lui a joué un tour cruel. Quand nous avons appris la vérité, j'ai dû agir.~
+@54   = ~Mais tu n'as pas laissé ce pauvre garçon tomber. Je respecte ce geste.~
+@55   = ~Aurais-tu agi autrement ?~
+@56   = ~Je ne vais pas mentir. Si c'était quelqu'un de mon sang, je serais tenté de protéger les miens. J'ai de la force, mais… on dirait que tu es bien plus forte. Comment appelez-vous ceci, vous autres paladins ? La foi ? La conviction ? La volonté ?~
+@57   = ~La Conscience.~
+@58   = ~Je crains que ce soit quelque chose que je n'aurai jamais vraiment.~
+@59   = ~Isra, ma chère amie, il est grand temps que nous priions ensemble, toi et moi. Sunie et Hanali – un duo imbattable !~
+@60   = ~Pries-tu seul, Coran ?~
+@61   = ~Tous les jours ! Toutes les heures ! Tous les mois… euh, d’accord, tous les ans serait plus proche de la vérité. Mais Hanali n’est pas une hypocrite avec ses dîmes et ses prêtres corpulents. Elle accepte le langage de l’amour, et c’est une de mes spécialités : un poème vivant, une symphonie de soupirs et un tribut en or qu’elle accepte avec un sourire gracieux.~
+@62   = ~Je ne pense pas qu’Hanali voit d’un bon œil les enfants abandonnés, Coran. Et Namara ?~
+@63   = ~C’est Un coup bas, ma chère. Mais un jour, Hanali bénira le premier amour de Namara, et ses enfants, et les siens. Parfois, c’est suffisant, vous savez. Et les pères sont… surfaits.~
+@64   = ~Ta fille a encore besoin de toi. Si tu as besoin de prier Hanali ce soir, Coran, pries-la pour qu’elle te guide. Peut-être que tu entendras enfin ce qu'elle essaie de te dire depuis tout ce temps.~
+
+
+/* ------ *
+ *  Dace  *
+ * ------ */
+@65   = ~Izzy, ma chérie, tu n'as jamais pensé que tu exagérais un peu avec tes habitudes de coiffure ? Je m'attends presque à te retrouver avec des bijoux tissés dans tes tresses un matin.~
+@66   = ~Des bijoux ? Ce ne serait pas pratique sur un champ de bataille.~
+@67   = ~Eh bien, ça ne t'a jamais arrêtée avant – allez, ma chérie… pas besoin de me regarder comme ça. C'est assez joli, je l'avoue. C'est juste que ça me semble demander énormément d'efforts pour une si petite chose.~
+@68   = ~Même les tresses compliquées ne sont pas aussi difficiles qu'elles le paraissent. Du moins, avec un peu de pratique.~
+@69   = ~Ce ne sont pas les tresses qui m'inquiètent ; c'est plutôt la longueur. Combien de temps te faut-il pour les laver, d'ailleurs ? Tout ceci devrait être un vrai fouillis maintenant... ~
+@70   = ~Mademoiselle Linton, dois-je vraiment te rappeler de de garder tes mains pour toi ?~
+@71   = ~Assez souvent… et voilà que je te lance à nouveau ce regard noir. Tu t’es habituée à ce regard, n'est-ce pas, Dolly ?~
+@72   = ~Tu me donnes plus qu'assez de raisons de le faire.~
+@73   = ~Ça doit bien valoir quelque chose, alors. Je suis contente d'être utile.~
+@74   = ~Dace, c'est *bien* suffisant.~
+@75   = ~Allez, ma puce... Je t'ai vu la regarder aussi, et pas étonnant. Tu as un œil plus perspicace que je ne l'aurais cru.~
+@76   = ~Ça te surprend ?~
+@77   = ~Eh bien... non, peut-être que non. C'est juste que vous, les nobles, n'y connaissez rien en élevage... ou du moins pas la moitié de ce que vous aimeriez croire. C'est triste à dire, mais quand on a des serviteurs qui font tout le reste pour vous, j'imagine que c'est ce qui arrive.~
+@78   = ~J'ai déjà entendu ce sentiment... de la part d'un maquignon qui essayait de tromper mon mentor sur une affaire. C'était une expérience mémorable, au moins.~
+@79   = ~Ne me regarde pas comme ça, Dolly. Je ne suis pas vraiment la femme la plus honnête, certes, mais en matière de chevaux, je pense que tu ne pourrais pas trouver quelqu'un de plus franc que moi.~
+@80   = ~Bizarrement, j'ai plutôt tendance à te croire.~
+@81   = ~Voilà, ma chérie. Je savais que tu étais douée.~
+@82   = ~Parfois, j'ai l'impression que tu ne m'approuves pas vraiment, ma chérie.~
+@83   = ~Seulement parfois ?~
+@84   = ~Voilà, tu recommences à être sarcastique. Mais j'aurais été encore plus surprise si tu avais approuvé. Tu es peut-être la paladine la plus bizarre que j'aie jamais rencontré, mais même toi, tu dois bien finir par te plier à la loi.~
+@85   = ~Tu prends vraiment un malin plaisir à m'irriter, n'est-ce pas ?~
+@86   = ~Tu ne comprends ça que maintenant, ma puce ?~
+@87   = ~Je ne comprends pas l'interêt.~
+@88   = ~Je pourrais essayer de te l'expliquer, mais je crains que ce soit une perte de temps pour toi et pour moi. Et on sait tous les deux que tu ne te laisses pas assez de temps libre, Dolly.~
+@89   = ~(soupir)~
+@90   = ~Dacian, je pensais à tes écuries...~
+@91   = ~Qu'en penses-tu, Dolly ?~
+@92   = ~*Dois-tu* persister à m'appeler par ce nom ridicule ?~
+@93   = ~Eh bien... non, je suppose que non, mais c'est presque devenu une habitude maintenant. Tu disais quelque chose, ma puce ?~
+@94   = ~J'avais... envisagé d'acheter un cheval à un moment donné. Je me suis contentée des chevaux de ma famille jusqu'à présent, mais… eh bien, ce n'est pas tout à fait pareil.~
+@95   = ~Je serais ravie de t'en réserver un, ma chérie, dès mon retour au loin. Je ne peux pas dire que quiconque dans la famille ait jamais eu affaire à des paladins, par contre. N'y a-t-il pas une sorte de charabia mystique étrange entre toi et tes chevaux ?~
+@96   = ~C'est ce qu'on m'a dit, même si je ne l'ai pas encore vécu moi-même. J'imagine que je ferais mieux de parler à quelqu'un de plus compétent pour répondre à nos besoins.~
+@97   = ~Non, non, non, ma chérie, on ne reprend pas le rameau d'olivier une fois qu'il a été offert. Ce serait vraiment impoli, après tout. Toi et moi, on devra retourner à la ferme une fois que tout sera terminé et se débrouiller du mieux qu'on peut.~
+
+
+/* --------- *
+ *  Nephele  *
+ * --------- */
+@98   = ~Isra, ma chère, as-tu déjà pensé à te caser et à te trouver un mari ? À ton âge, j'avais un mari et quelques enfants qui couraient partout !~
+@99   = ~Non... non, je n'y ai pas pensé, et je n'ai pas l'intention de faire autrement.~
+@100  = ~Mais tu ferais une si charmante mère !~
+@101  = ~Cette conversation est-elle vraiment nécessaire, Nephele ?~
+@102  = ~Le pourpoint de Yondalla, ma fille, mais ne crie pas. Hum !~
+@103  = ~Ma chère, ton maquillage est toujours impeccable. C'est une coquetterie de fille, je sais, mais pourrais-tu m'aider avec ces pattes d'oie ? Je n'arrive jamais à les cacher correctement !~
+@104  = ~Tu n'as pas besoin de dire que c'est une coquetterie avec moi, Nephele. Hmm... ce serait un peu plus difficile sur la route, mais je pense que je peux y arriver.~
+@105  = ~Ça fait des années que je ne me suis pas maquillée correctement. Je n'ai jamais été très douée pour ça, à vrai dire.~
+@106  = ~Oh ?~
+@107  = ~J'ai passé quelques nuits avec un groupe de Sharessans, et je me suis bien amusée. La prêtresse principale avait les mains les plus prudentes !~
+@108  = ~C'est vrai ?~
+@109  = ~Oh oui, elle était très douée.~
+@110  = ~Douée ? Je vois.~
+@111  = ~... Oh là là, je ne voulais pas dire...~
+@112  = ~Je sais ce que tu voulais dire, ne t'inquiète pas.~
+@113  = ~Bien ! Parce que je n'ai jamais...~
+@114  = ~J'en suis certaine.~
+@115  = ~Excuse-moi.~
+@116  = ~Bien sûr.~
+
+
+/* ------- *
+ *  Ninde  *
+ * ------- */
+@117  = ~Isra, ma chérie. Je dois dire que c'est agréable de voyager à nouveau avec quelqu'un qui a de la classe, même si tu es un peu trop pieuse. Enfin, Sunie… hum. Je peux presque compatir.~
+@118  = ~Vraiment ? Tu ne t'en es pourtant jamais vraiment montré capable...~ 
+@119  = ~Et moi qui pensais que mon estime pour la beauté était devenue presque légendaire. Quant à toi, ma chère… Je n'ai jamais été très intéressée par les femmes avant, mais peut-être juste cette fois-ci.~
+@120  = ~Vraiment, Isra. À voire cette expression, j'en arriverais presque à penser que tu ne m'apprécies pas du tout. (boude) Tu n'es pas drôle du tout.~
+@121  = ~Te divertir n'est pas vraiment une priorité, Ninde.~
+@122  = ~Non, apparemment pas. Et apprendre à ces crétins les bonnes pratiques d'hygiène ne semble pas non plus... dommage. J'aurais aimé voir cette désapprobation moralisatrice se transformer en quelque chose d'utile, pour une fois.~
+@123  = ~Pour l'instant, oui, je le crois. Quelle nuit cela aurait pu être… dommage.~
+@124  = ~Pardonne-moi mon incrédulité.~
+@125  = ~Vraiment, si tu ne fais pas attention, ton visage risque de se figer ainsi. Mon histoire ne doit pas avoir été si terrible.~
+@126  = ~Tes récits de conquête ne m'intéressent pas, Ninde. Que tu parles de telles choses... cela m'en dit long sur ton caractère.~
+@127  = ~Oh, mon Dieu. C'est ici que tu me fais la leçon sur la vilaine petite fille que j'ai été ?~
+@128  = ~Tu penses vraiment si peu de moi ?~
+@129  = ~Oh, mais Isra… J’ai été une *vraie* vilaine fille. Et c’est tellement amusant.~
+@130  = ~Dois-je me pencher et recevoir ma fessée maintenant, ou est-ce que ça suffira plus tard ? Je vois qu’on est un peu occupés en ce moment.~
+@131  = ~Il vaut mieux que tu fasses tes plaisanteries ailleurs, Ninde. J’ai peu de patience pour tes piques à longueur de journée.~
+@132  = ~Ou jamais, semble-t-il.~
+@133  = ~Ou jamais.~
+@134  = ~Ninde ? Es-tu incapable de garder ta bouche fermée ?~
+@135  = ~Pour une Sunite, ma puce, tu es incroyablement ennuyeuse. Cette histoire était fade, à tous points de vue. Sauf la tienne, apparemment.~
+@136  = ~Si le respect élémentaire rend ennuyeuse, alors je ne souhaite pas qu'il en soit autrement.~
+@137  = ~Au moins, tu ne seras pas déçue. Pourtant, j'attendais mieux de toi. Les sunites ont généralement une ou deux histoires à raconter.~
+@138  = ~Quoi que tu penses de ma foi, tu n'en comprends manifestement pas la véritable nature.~
+@139  = ~Oh, je ne sais pas. J'ai couché avec suffisamment d'entre vous pour savoir que votre « religion » n'est guère plus qu'un prétexte à des orgies arrosées, Isra. Tu n'as pas besoin de cacher ton secret devant moi, vraiment !~
+@140  = ~Sans les impératifs de l'honneur, je serais bien obligée de ne pas te frapper pour ce blasphème.~
+@141  = ~C'est drôle, j'ai connu bien des paladins qui utilisaient l'honneur comme excuse pour faire exactement cela.~
+@142  = ~Tu en sais aussi peu sur l'honneur que sur ma foi si tu y crois vraiment, Ninde. Même si je répugne à faire des suppositions sur tes exploits passés, si tu as déjà eu affaire à des paladins, je ne peux m'empêcher de penser que c'est de ta faute, pas de la leur.~
+@143  = ~Je pense avoir plus d'expérience avec « l'honneur » que la plupart. « L'honneur » a tué beaucoup de mes amis, Isra, qui ne méritaient pas d'être traqués comme des chiens enragés. L'honneur est aveugle, il est noir et blanc, et il ne reconnaît aucune des innombrables nuances de gris. Nous ne vivons pas dans un monde noir et blanc, mais ton honneur exige qu'il soit traité comme tel. Ne me parle pas d'honneur.~
+@144  = ~Et ne me parle pas de nuances de gris, Ninde. Il y a aussi peu de place pour cela dans le monde d'une Sharite que dans le mien. Blâme les autres, si tu n'as pas la force d'affronter tes propres défauts, mais ne t'attends pas à ce que je t'écoute.~
+@145  = ~Pourquoi, Isra... Je commençais à croire que tu ne changerais jamais d'avis ! Oh, ne prends pas un air si renfrogné tout à coup. Personne ne pourrait te reprocher d'admirer les biens, ma chérie.~
+@146  = ~Vraiment, Ninde ?~
+@147  = ~Dois-je quoi, ma belle ? Tu désapprouves tellement de choses qu'il est parfois difficile d'en garder la trace.~
+@148  = ~J'avais… espéré que le sacrifice de <CHARNAME> te changerait davantage.~
+@149  = ~Oh, je vois. Tu avais espéré qu'une si douce expression d'amour désintéressé suffirait à purifier les ténèbres de mon cœur noirci… quelle délicieuse naïveté de ta part.~
+@150  = ~Je n'ai jamais dit ça.~
+@151  = ~Non, je suppose que non. Et à vrai dire, non. Je n'ai aucune envie de me confier à toi, paladine.~
+@152  = ~Je ne te trahirais jamais, Ninde.~
+@153  = ~Peut-être pas, mais je n'ai pas besoin de ton aide, quoi qu'il en soit.~
+@154  = ~Très bien, mais si tu changes d'avis, je serai toujours là.~
+@155  = ~Oh, je vois. Tu avais espéré qu'une si douce expression d'amour désintéressé suffirait à purifier les ténèbres de mon cœur noirci... mais après tout, il n'y avait rien de terriblement désintéressé dans le soi-disant sacrifice de <CHARNAME>.~
+@156  = ~Non... non, je suppose que non.~
+@157  = ~Ninde, je commence à m'inquiéter pour toi.~
+@158  = ~Eh bien, comme c'est merveilleux pour moi ! Qu'est-ce qui a bien pu provoquer ce délicieux changement d'humeur, hein ?~
+@159  = ~Cette nouvelle obsession pour la mort et la décomposition...~
+@160  = ~Nouvelle, dis-tu ? Chérie, tu n'as vraiment pas prêté attention du tout, n'est-ce pas ? J'aurais cru la nécromancie plus évidente que ça.~
+@161  = ~Dis ce que tu veux, la situation a empiré.~
+@162  = ~Et maintenant, après des semaines de silence et de récriminations, tu t'inquiètes soudain de mon état d'esprit ? Chère et douce Isra, comme tu dois éprouver de la compassion en ce moment !~
+@163  = ~Je ne t'ai jamais considérée comme une menace auparavant, Ninde. Cela commence à changer.~
+@164  = ~Tu t'attends à ce que je te craigne, ma fille ? Crois-tu que je me soucierais encore de l'issue d'un tel combat ? Non. Plus maintenant. Si tu souhaites vraiment me défier, paladine, je l'accueillerais presque avec plaisir.~
+@165  = ~Je ne te crois pas, Ninde. Pas encore, du moins.~
+@166  = ~Alors je te suggère de ne plus m'embêter tant que tu ne seras pas prête à faire plus que simplement parler, hein ? Je t'assure, Isra... J'attendrai.~
+
+
+/* --------------- *
+ *  Kulyok's Tiax  *
+ * --------------- */
+@167  = ~Tiax régnera sur tout, ils ont dit ! Ses anciens compagnons seront écartelés, Ils ont dit ! Personne ne doutera de la colère éternelle de Tiax, ils ont dit, lorsqu'ils ont pris le puissant Tiax à Spellhold pour prendre sa place parmi les plus grands sorciers et prêtres de son temps !~
+@168  = ~Et maintenant ? Même une paladine effrontée a un meilleur équipement que moi !~
+@169  = ~<CHARNAME> t'a donné un excellent équipement, Tiax. Non pas que tu sois susceptible de l'utiliser à quoi que ce soit d'utile.~
+@170  = ~Tiax en vaut la peine ! Une fois qu'il sera au sommet de la plus haute montagne, la barbe enneigée et les reins couverts de fourrure de léopard, tu réaliseras ton amour éternel pour Tiax, mais il sera trop tard !~
+@171  = ~<CHARNAME>, tiens-le simplement loin de moi. S'il te plaît.~
+@172  = ~Tu es très jolie aujourd'hui, paladine aux cheveux noirs. Tiax demande avec suspicion : es-tu déjà amoureuse de lui, pour te maquiller de façon si sensuelle et le regarder avec tant d'ardeur ? Est-ce de la passion pour le Grand Tiax qu'il perçoit ?~
+@173  = ~Par Sunie, Tiax, ouvriras-tu un jour les yeux et verras-tu le monde tel qu'il est vraiment ?~
+@174  = ~Cyric a essayé, et cela ne lui a rien apporté de bon, Tiax le sait. Tiax est malin ! Le monde réel continue peut-être d'attirer Tiax dans sa grisaille vide, mais Tiax ne se soumettra jamais !~
+@175  = ~J'en ai bien peur...~
+@176  = ~Si la paladine se comporte bien et apporte sa bière à Tiax après le dîner, Tiax lui enseignera les voies de Cyric et lui montrera le seul véritable chemin pour devenir son Élue ! Mais seulement après le Grand Tiax, bien sûr. Car il gouvernera tout !~
+
+
+/* -------------- *
+ *  Kulyok's Xan  *
+ * -------------- */
+@177  = ~Dix-sept secondes.~ [o#xan000]
+@178  = ~Je vous demande pardon ?~
+@179  = ~La tresse sur laquelle vous avez passé la moitié de la matinée. Elle a duré exactement dix-sept secondes lors de notre dernière escarmouche. Un nouveau record, je crois.~
+@180  = ~C'était du temps bien employé, alors, si cela vous a même attiré l'attention. Oserais-je vous demander pourquoi vous vous en êtes donné la peine ?~
+@181  = ~La curiosité. Mais pourquoi ce sentiment d'étrangeté m'a-t-il soudainement envahi alors que j'étais sur le point de mourir pour la centième fois ? Je n'arrive pas à l'imaginer. De plus, je ne comprends pas pourquoi vous perdiez du temps sur quelque chose d'aussi éphémère.~
+@182  = ~La beauté est durable, Xan. Dans l'œil de celui qui regarde, dans l'amour qui naît d'un seul regard… même dans le souvenir. Un elfe de la majestueuse cité d'Evereska pourrait sûrement le voir~
+@183  = ~(soupir) Les temples et les tours d'Evereska brûleront eux aussi un jour. Et même des millénaires de paix sembleraient alors quelques secondes. À quoi servent les souvenirs vides ? Ils ne servent à rien. Et il n'y a aucun espoir.~
+@184  = ~L'espoir est aussi dans l'œil de celui qui regarde, Xan.~
+@185  = ~À moins que ce ne soit un Orbe des Anciens.~
+@186  = ~Certains de nos frères disent qu'Hanali, la déesse elfique de l'amour, est l'un des nombreux visages de Sunie Cheveux-de-Feu. Qu'en pensent les elfes, Xan ?~
+@187  = ~C'est fort possible. Bien que nous croyions qu'Hanali est elfique, et seulement elfique, une partie de la Déesse Triunique, avec Sehanine Arc-de-Lune et Aerdrie Faenya.~
+@188  = ~Croyez-vous que cela blesserait votre orgueil de savoir que les elfes ont vénéré une déesse humaine pendant tout ce temps ?~
+@189  = ~Je… ne sais pas. Peut-être. Mais ce n'est pas une question de race : c'est une question de confiance. Si Corellon se révélait soudainement humain, je me tournerais quand même vers lui. Je ne le vénérerais pas moins : je ne sais tout simplement pas comment. Mais je me sentirais trahi par ce mensonge.~
+@190  = ~Est-ce un mensonge macabre, cependant ? Que les jeunes elfes amoureux connaissent la joie pendant les jours saints d'Hanali ? Que des objets d'une grande beauté sont créés en son nom ? Et que les prêtres humains et elfiques de Sunie se rapprochent ?~
+@191  = ~(soupir) Mais quand la vérité éclatera, tout ne sera-t-il pas souillé ?~
+@192  = ~Pas si ton cœur a connu l'amour. Le véritable amour triomphe de tout, et le pardon en fait partie.~
+@193  = ~Xan... ces regards furtifs sont-ils vraiment nécessaires ? De toute façon, je ne pense pas que qui que ce soit d'autre s'intéresse à ces biscuits restants.~
+@194  = ~Parce que la dernière fois que je n'ai pas regardé, un certain rejeton de Bhaal a mangé toute ma part. Ou peut-être que c'était le duc Belt : ma mémoire est floue sur ce point.~
+@195  = ~Ah... c'était peut-être moi.~
+@196  = ~Des biscuits à l'avoine et aux raisins secs ? Je ne te prendrais pas pour ce genre de personne.~
+@197  = ~Ils sont nutritifs et bons pour la ligne. En tout cas, <CHARNAME> avait dit que tu t'en étais plaint assez fort.~
+@198  = ~(soupir) C'était une diversion, et <CHARNAME> le savait parfaitement. C'était sans doute une vengeance pour la disparition des chaussettes dans le Bois du Manteau. Peu importe.~
+@199  = ~Tu étais derrière la disparition des chaussettes ? J'avais supposé que c'était Imoen.~
+@200  = ~Oh, c'en était une. Et la malheureuse fille a commencé par *les miennes*, les faisant prendre une teinte rose horrible. Quand j'ai tenté un contresort, à sa plus grande joie, TOUTES les chaussettes ont disparu, à commencer par celles de <CHARNAME>, et la rumeur sous-entendait  que d'autres objets étaient également touchés. Notre leader n'était pas content.~ ~Oh, c'en était une. Et la malheureuse fille a commencé par *les miennes*, les faisant prendre une teinte rose horrible. Quand j'ai tenté un contresort, à sa plus grande joie, TOUTES les chaussettes ont disparu, à commencer par celles de <CHARNAME>, et la rumeur sous-entendait que d'autres objets étaient également touchés. Notre leader n'était pas contente.~
+@201  = ~C'est étrange de se rappeler à quel point nos pensées étaient autrefois dominées par des préoccupations mesquines.~
+@202  = ~Nous avons toujours des biscuits. Avec les Voleurs d'Ombres, les Sorciers encapuchonnés, les bâtiments détruits, des sommes d'or inimaginables et le chaos généralisé. Et nous avons <CHARNAME>.~
+@203  = ~Et est-ce mieux ou pire que des biscuits ?~
+@204  = ~(soupir) Ne posez pas ce genre de questions.~
+@205  = ~Quelque chose me dit que <CHARNAME> ne sera pas un Seigneur du Meurtre très accompli.~ [o#xan000]
+@206  = ~<CHARNAME> a bon cœur. Vous le savez aussi bien que moi. Quoi qu'il arrive, il ne prendra jamais la place de Bhaal.~ ~<CHARNAME> a bon cœur. Vous le savez aussi bien que moi. Quoi qu'il arrive, elle ne prendra jamais la place de Bhaal.~
+@207  = ~N'est-ce pas lui ? Oui, <CHARNAME> est charmant, loyal et sait écouter. Il est l’un des meilleurs amis et compagnons que j'aie jamais eus... mon seul véritable ami, peut-être.~ ~N'est-ce pas elle ? Oui, <CHARNAME> est charmante, loyale et sait écouter. Elle est l'une des meilleures amis et compagnons que j'aie jamais eus... ma seule véritable amie, peut-être.~
+@208  = ~Mais <CHARNAME> est aussi un être divin qui fait des choix seul, lorsqu'il n'y a que lui et Solaire – pendant que nous, heureusement, gisons inconscients. Quelles questions se posent ? Quels choix sont faits ? Nous ne le saurons que lorsque le rideau se lèvera et que <CHARNAME> prendra la place de son père. Ou pas.~ ~Mais <CHARNAME> est aussi un être divin qui fait des choix seule, lorsqu'il n'y a que elle et Solaire – pendant que nous, heureusement, gisons inconscients. Quelles questions se posent ? Quels choix sont faits ? Nous ne le saurons que lorsque le rideau se lèvera et que <CHARNAME> prendra la place de son père. Ou pas.~
+@209  = ~J'ai confiance en <CHARNAME> et en lui. Et vous m'étonnez. Ne croyez-vous pas en lui ?~ ~J'ai confiance en <CHARNAME> et en elle. Et vous m'étonnez. Ne croyez-vous pas en elle ?~
+@210  = ~Ce n'est... pas une question de foi, ni de confiance. Plus maintenant. Les prophéties d'Alaundo sont à l'œuvre. Et une personne, aussi brillante et courageuse soit-elle, ne peut leur résister.~
+@211  = ~Ou le peut-il ?~ ~Ou le peut-elle ?~
+@212  = ~Les prophéties sont rarement gravées dans la pierre, Xan, et ne sont jamais pleinement comprises qu'après coup. J'hésiterais à émettre des hypothèses si tôt.~

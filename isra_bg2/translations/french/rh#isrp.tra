@@ -1,0 +1,145 @@
+@0 = ~Tu souhaites vraiment que l’on se quitte, <CHARNAME> ?~ [rh#is155]
+@1 = ~Pour le moment, oui.~
+@2 = ~Désolé, non. Je préfère ne pas le faire.~ ~Désolée, non. Je préfère ne pas le faire.~
+@3 = ~Je vois. Si tu changes d'avis, j'ai l'intention de visiter le temple de Lathandre au moins brièvement avant de quitter la ville. Tu pourras peut-être m'y retrouver.~
+@4 = ~Je vois. Je crains de n'avoir aucune envie de rester ici en attendant. Nous nous reverrons peut-être.~
+@5 = ~Très bien. Je suis ravie de l'entendre.~
+@6 = ~Bonjour, <CHARNAME>. Je suis ravie de te revoir.~ [rh#is156]
+@7 = ~Voudrais-tu me rejoindre ?~
+@8 = ~Bonjour, Isra. Je voulais juste prendre de tes nouvelles.~
+@9 = ~Bien sûr, mon seigneur.~ ~Bien sûr, ma dame.~
+@10 = ~Très bien, merci.~
+@11 = ~Tu me suis dans l'espoir de récupérer quelque chose qui t'est cher. Je dis que plus tu continues ainsi plus tu perdras.~
+@12 = ~Pense à la charmante Isra. Certaines histoires sont trop tragiques, même au goût d'une Sunite.~
+@13 = ~Je n'ai pas peur de toi, vampire.~
+@14 = ~Oh, mais tu devrais. Suis-moi plus loin, <CHARNAME>, et tu perdras plus que tu ne peux l'imaginer ! Dès maintenant !~
+@15 = ~La bataille finale avec Bodhi.
+
+Bodhi est apparue dans une embuscade peu avant que j'atteigne son refuge, m'avertissant qu'elle était au courant de ma poursuite et qu'elle me volait la personne qui m'est la plus chère : Isra. Avant de disparaître et de déchaîner d'autres créatures mortes-vivantes sur moi, Bodhi m'a prévenu que si je continuais, je perdrais encore plus que je ne l'aurais imaginé. Je ne peux pas abandonner le  Rhynn Lanthorn... mais maintenant, la vie et l'âme immortelle de celle que j'aime sont également en jeu !~
+@16 = ~Un amie est atteint de vampirisme. Un vieux livre suggérerait que les disciples d'Oghma pourraient en savoir plus.~
+@17 = ~Lors du combat contre sa sœur Bodhi, j'ai perdu un être cher. Je cherche un moyen de le guérir.~
+@18 = ~Êtes-vous venu chercher la sagesse du Seigneur de la connaissance ? Le Dieu Sage est prêt.~ ~Êtes-vous venue chercher la sagesse du Seigneur de la connaissance ? Le Dieu Sage est prêt.~
+@19 = ~Non, merci, je n'ai pas besoin d'aide pour le moment.~
+@20 = ~Elhan ! J'ai le corps à moitié vampire d'Isra ici à cause de vous ! Vous allez me dire maintenant comment la sauver !~
+@21 = ~Un être cher a été enlevé par un vampire. À quoi puis-je m'attendre quand je le retrouverai ?~
+@22 = ~Quelqu'un qui me tient à cœur est tombé aux mains d'un vampire. Y a-t-il un moyen de la sauver ?~
+@23 = ~Mais... non, j'ai déjà beaucoup préparé cette rencontre, <CHARNAME>. Je vous ai prévenu que vous subiriez une grande perte si vous poursuiviez votre avancée vers moi. Je n'ai pas menti.~
+@24 = ~Vous avez déjà pris trop ! Vous rendrez l'âme d'Imoen et d'Isra !~
+@25 = ~Et vous avez tenu cette promesse. Rendez-moi Isra et peut-être serai-je clément.~ ~Et vous avez tenu cette promesse. Rendez-moi Isra et peut-être serai-je clémente.~
+@26 = ~Je vous aurais pourchassé uniquement pour le kidnapping d'Isra. Elle compte beaucoup pour moi.~
+@27 = ~Vous accordez trop de confiance aux sentiments. La récupération d'Isra ne vous sauvera pas.~
+@28 = ~La voici, même si elle est perdue pour vous. On dit que rien n'est plus ignoble qu'un paladin déchu, et cela pourrait s'avérer vrai. Je doute que vos tâtonnements aient pu inspirer la loyauté que j'ai acquise d'une morsure et d'un regard.~
+@29 = ~La bataille finale avec Bodhi.
+
+Bodhi a transformé Isra en vampire ! Ou... ou presque. Le processus n'a peut-être pas été achevé depuis que Bodhi l'a eue. Je la perdrai si quelque chose ne peut être fait. Peut-être que le mage de guerre elfe connaîtrait un moyen de restauration... ou Elhan...~
+@30 = ~Un stratagème intéressant, même si je suis sûr que son sort servira toujours d'exemple, que vous souhaitiez qu'elle revienne ou non.~
+@31 = ~Voyez-vous cela, <CHARNAME> ? Elle n'est pas encore complètement transformée, et pourtant elle est déjà à moi pour l'utiliser contre vous. Voilà pour le véritable amour.~
+@32 = ~Que... souhaitez-vous de moi, maîtresse ?~
+@33 = ~<CHARNAME> ? Je... par tous les dieux, ma tête...~ [rh#is148]
+@34 = ~La bataille finale avec Bodhi.
+
+J'avais craint pendant un certain temps que la vengeance finale de Bodhi sur moi soit de me prendre Isra pour toujours, mais il semble que les informations du livre de traditions s’avéraient exactes... L'idole d'Amaunator a non seulement ramené Isra à la vie, mais a également levé la malédiction vampirique qui pesait sur elle.~
+@35 = ~Ce... ce n'était pas juste un terrible cauchemar, n'est-ce pas ?~
+@36 = ~Ça va, Isra ? Tu as l'air dans un piteux état.~
+@37 = ~J'ai bien peur que non. Elle t'a transformé en vampire.~
+@38 = ~C'est fini maintenant, au moins. Tu es redevenue toi-même.~
+@39 = ~Allez, Isra. On n'a pas le temps pour discuter de tout ceci~
+@40 = ~Je me sens encore plus mal. Je... je me sens...~
+@41 = ~Oui... oui, je me souviens. Cela explique pourquoi... pourquoi je me sens...~
+@42 = ~Vraiment ? Je... ne pense pas. Je me sens...~
+@43 = ~Tu ne comprends pas. Je... je me sens...~
+@44 = ~Par Sunie, je ne me suis jamais aussi mal sentie de ma vie. Elle... Bodhi m'a *damné*, <CHARNAME>. Elle m'a complètement damné.~
+@45 = ~Un paladin ne peut pas commettre le mal... et certainement pas être mauvais, et moi... être un vampire, c'est être un anathème, <CHARNAME>. Tu dois comprendre.~
+@46 = ~Tu veux dire... tu veux dire que tu es déchue ?~
+@47 = ~Mais ce n'était pas ta faute !~
+@48 = ~Je crois que oui. Que va-t-il se passer maintenant ?~
+@49 = ~C'est une complication dont je n'ai pas besoin pour l'instant. Débrouille-toi toute seule.~
+@50 = ~Je... oui, c'est ce que je crains.~
+@51 = ~Je sais. Mais les faits sont ce qu'ils sont.~
+@52 = ~Je dois retourner à Athkatla... pour prévenir mon ordre. Ils sauront quoi faire. Si nous pouvions les attendre au temple de Lathandre...~
+@53 = ~Tu en as déjà fait assez pour moi, <CHARNAME>, et je sais qu'il y a d'autres affaires urgentes à régler, mais... s'il te plaît, je voudrais te garder avec moi.~
+@54 = ~Je ne t'abandonnerais jamais maintenant, Isra. Pas comme ça.~
+@55 = ~Il te suffisait de demander. Nous y allons immédiatement.~
+@56 = ~Je n'ai vraiment pas le temps, Isra. Débrouille-toi toute seule.~
+@57 = ~Je... je vois. Alors je m'en occuperai moi-même. Au revoir, <CHARNAME>.~
+@58 = ~Le départ d’Isra.
+
+Malheureusement, le temps passé par Isra en tant que vampire a eu un effet secondaire inattendu : elle est déchue. Je lui ai demandé de régler ce problème elle-même et je ne suis pas sûr de la revoir.~ ~Malheureusement, le temps passé par Isra en tant que vampire a eu un effet secondaire inattendu : elle est déchue. Je lui ai demandé de régler ce problème elle-même et je ne suis pas sûre de la revoir.~
+@59 = ~Merci, <CHARNAME>. Merci.~
+@60 = ~Une chanson à chanter
+
+Malheureusement, le passage d'Isra en tant que vampire a eu un effet secondaire inattendu : elle est déchue. Nous devons nous rendre au temple de Lathandre pour voir ce qu'on peut faire pour elle.~
+@61 = ~Isra. Je suis venu dès que j'ai appris la nouvelle. Dois-je supposer que ta... situation... ne s'est pas améliorée ?~
+@62 = ~Ce n'est pas le cas, messire.~
+@63 = ~Je ne m'attendais pas à ce que ce soit le cas.~
+@64 = ~Et vous devez être <CHARNAME>. J'ai entendu votre nom mentionné plus d'une fois récemment. Je connais la version des faits d'Isra, mais j'aimerais aussi entendre la vôtre.~
+@65 = ~Elle a été transformée contre sa volonté. Quel que soit le mal qu'elle a commis, on peut  certainement lui pardonner.~
+@66 = ~C'est ma faute, pas la sienne. Bodhi l'a enlevée à cause de moi.~
+@67 = ~Vous êtes fou de lui en vouloir. Elle n'avait pas le choix.~
+@68 = ~Je vois. Vous l’aimez, n'est-ce pas ?~
+@69 = ~Vraiment, monsieur...~
+@70 = ~C'est une question assez simple, Isra.~
+@71 = ~Je l'aime. Plus que je ne pourrais le dire.~
+@72 = ~Qu'est-ce que cela a à voir ?~
+@73 = ~Je... Je ne suis pas sûr. Je crois que oui.~ ~Je... Je ne suis pas sûre. Je crois que oui.~
+@74 = ~Si j'ai bien compris l'histoire, vous vous êtes suffisamment soucié d'elle pour la ramener à la vie sans espoir de résurrection... ce n'est pas rien. Il y a des histoires dans nos bibliothèques moins glorieuses que celle que j'ai lue dans cette lettre.~ ~Si j'ai bien compris l'histoire, vous vous êtes suffisamment souciée d'elle pour la ramener à la vie sans espoir de résurrection... ce n'est pas rien. Il y a des histoires dans nos bibliothèques moins glorieuses que celle que j'ai lue dans cette lettre.~
+@75 = ~Vous oubliez la fin, messire.~
+@76 = ~Pas du tout. Une pénitence appropriée sera bien sûr requise.~
+@77 = ~Quelle que soit la tâche que vous nous confierez, nous nous en chargerons avec plaisir.~
+@78 = ~Nous avons une cité elfique à sauver, monsieur. Le temps presse.~
+@79 = ~Et la voici. C’est une quête mortelle et  non nécessaire à accomplir.~
+@80 = ~Isra a bien mentionné les difficultés auxquelles Suldanessellar est confrontée. S'ils sont ne serait-ce que la moitié moins graves qu'elle le soupçonne, je ne souhaite pas vous détourner de votre véritable mission.~
+@81 = ~Une preuve supplémentaire de courage n'est guère nécessaire, et la violence n'est de toute façon pas un hommage approprié à la Dame Cheveux de Feu. Quelque chose de plus simple devrait suffire.~
+@82 = ~Plus simple, messire?~
+@83 = ~Oui. Il y a un barde de notre foi qui séjourne à l'auberge de Mithrest, nommé Ilian. Passe une soirée avec lui ; raconte-lui ton histoire. Comme je l'ai dit, c'est une histoire qui a sa place dans nos archives, quoi qu'il en soit.~
+@84 = ~Alors considère cela comme terminé.~
+@85 = ~Alors... une quête symbolique ? N’est-ce pas un peu inutile ?~
+@86 = ~Une soirée de détente serait vraiment appréciée de toute façon.~
+@87 = ~Vous avez vraiment la divinité la plus laxiste qui soit, n'est-ce pas ?~
+@88 = ~Je considérerai cela comme fait quand ce sera fait, mon seigneur.~ ~Je considérerai cela comme fait quand ce sera fait, ma dame.~
+@89 = ~Une chanson à chanter
+
+Le mentor d'Isra, Sir Evendur, nous a confié une tâche étrange pour sa réinvestiture. Nous devons rencontrer un barde du nom d'Ilian à l'auberge de Mithrest et lui raconter l’histoire d’Isra.~
+@90 = ~Si vous préférez quelque chose de plus exigeant, c'est possible.~
+@91 = ~<CHARNAME>, ties-toi correctement ! Je suis désolée, messire je...~
+@92 = ~Peu importe, Isra. Reviens demain matin et nous nous reparlerons.~
+@93 = ~Vu ce qui t’attend, je le crois certainement.~
+@94 = ~Eh bien, eh bien... avec quelle charmante compagnie je me trouve en cette belle soirée. Pugney, mon ami, puis-je vous demander une autre tournée de vin ?~
+@95 = ~Vous ne m'avez toujours pas payé la dernière, Ilian.~
+@96 = ~Ahh... oui, eh bien. Un autre verre et j'aurai peut-être été assez stupide pour défier cet homme pour les faveurs de sa dame...~
+@97 = ~Ahh... oui, eh bien. J'ai déjà l'impression de voir double... deux jeunes femmes ici, toutes aussi charmantes l'une que l'autre. Oh là là, mais la déesse m'a souri à en ce jour...~
+@98 = ~(rire) Ça suffit. Vous êtes Ilian, je suppose ?~
+@99 = ~Le seul et unique.~
+@100 = ~Et connaissez-vous Sir Evendur Piègelarme ?~
+@101 = ~Je suis… oh, je vois. Vous devez être l'élève rebelle de monseigneur… J'ai beaucoup entendu parler de vous, madame, mais pas autant que je l'aurais souhaité.~
+@102 = ~Si vous avez fini de flirter, nous avons une histoire à vous raconter.~
+@103 = ~Eh bien, la soirée s'annonce plutôt divertissante.~
+@104 = ~Un barde sunite ivres, Isra ? Au matin, il ne se souviendra même pas de l'histoire !~
+@105 = ~À bien y réfléchir, je suis barde. Je devrais peut-être écrire cela moi-même.~
+@106 = ~On devrait peut-être demander à Haer'dalis de s'en charger.~
+@107 = ~Eh bien, alors... venez, asseyez-vous un moment. Prenez soin de l'or que je dois à ce cher Pugney, si vous voulez bien. Il faudra peut-être toute la soirée pour que ce soit correct.~
+@108 = ~Une chanson à chanter
+
+Nous avons rencontré Ilian... un homme pour le moins bavard. La soirée a été longue, certes, mais il semblait enfin satisfait de l'histoire. Elle a encore besoin d'être peaufinée, dit-il, mais il nous a demandé d'informer Sir Evendur demain matin quoi qu'il en soit.~
+@109 = ~Oh, il n'y a aucun danger, je vous l'assure.~
+@110 = ~Ne soyez pas ridicule, mon ami. On ne peut jamais rendre justice à sa propre histoire... c'est un fait établi.~
+@111 = ~Et priver un autre de son moment de gloire – et moi-même du plaisir qu'il procure ? Oh, mon Dieu, je ne pense pas.~
+@112 = ~Ahh... tu es réveillé. Bien. Pouvons-nous retourner au temple de Lathandre maintenant ?~ ~Ahh... tu es réveillée. Bien. Pouvons-nous retourner au temple de Lathandre maintenant ?~ [rh#is149]
+@113 = ~Pardonne-moi mon agitation, mais je préférerais laisser ce cauchemar derrière moi au plus vite.~
+@114 = ~Dois-je supposer que tu as parlé avec Ilian ?~
+@115 = ~Pendant les quelques heures où il était assez sobre pour écouter, oui.~
+@116 = ~Cela lui ressemble beaucoup.~
+@117 = ~Il est peut-être… excentrique, mais il est brillant dans ce qu’il fait. Je ne connais personne qui puisse apaiser les cœurs aussi bien que lui.~
+@118 = ~Oh. Je vois. Vas-tu recueillir son histoire, alors ?~
+@119 = ~Avec le temps, oui. Pour l’instant, cependant, si tu te sens à nouveau digne de prières, retrouver ton statut devrait être aussi simple que cela.~
+@120 = ~Bien sûr. Merci, messire.~
+@121 = ~Avant que tu ne partes, j’ai quelque chose à te donner. J’avais envisagé de te le remettre lors de votre adoubement, mais le sentiment a fini par l’emporter.~
+@122 = ~Quoi ? Oh... non, je ne pourrais pas... ~
+@123 = ~Prends-le, Isra. Tu en auras plus besoin que moi à l'avenir, et tu l'as plus que mérité.~
+@124 = ~Je... très bien, si vous insistez. Merci, monsieur, pour tout.~
+@125 = ~Adieu, mon ami, et bonne chance.~
+@126 = ~Une chanson à chanter
+
+Restaurer le statut de paladin d'Isra s'est avéré être une tâche simple (quoique longue). Je peux maintenant me concentrer à nouveau sur Irenicus.~
+@127 = ~Je crois qu'Ilian vous attend.~
+@128 = ~Laissez-moi tranquille. J'attends quelqu'un.~
