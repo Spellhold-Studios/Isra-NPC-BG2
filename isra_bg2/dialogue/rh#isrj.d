@@ -1787,7 +1787,7 @@ END
 END
 
 CHAIN RH#ISRJ t6a.10
-@541 /* I never expected to miss finding her searching through by baggage in the evening, or the strange questions she would ask me at times, but... I do. More than I can say. Even her unwelcome advice... */
+@541 /* I never expected to miss finding her searching through my baggage in the evening, or the strange questions she would ask me at times, but... I do. More than I can say. Even her unwelcome advice... */
 = @542 /* (smile) She used to like to tease me about you as well, <CHARNAME>. I do not know how she knew, but she did. Mayhap that should not surprise me either. */
 == RH#ISRJ IF ~Gender(Player1,MALE)~ THEN @543 /* "A handsome guy like that? He must be perfect for a Sunite," she would tell me. I simply brushed her off, of course, though now... */
 == RH#ISRJ IF ~Gender(Player1,FEMALE)~ THEN @544 /* "<CHARNAME> likes girls too, if that's what you're worried about," she would tell me. I simply brushed her off, of course, though now... */
@@ -1821,7 +1821,7 @@ IF ~~ + t6a.20
 END
 
 IF ~~ t6a.15
- SAY @554 /* (smile) I never expected to miss finding her searching through by baggage in the evening, or the strange questions she would ask me at times, but... I do. More than I can say. */
+ SAY @554 /* (smile) I never expected to miss finding her searching through my baggage in the evening, or the strange questions she would ask me at times, but... I do. More than I can say. */
 	++ @555 /* She only did it because it annoyed you, you know. */ + t6a.16
 	++ @556 /* Strange questions? I must have missed those. */ + t6a.17
 	++ @557 /* I'm beginning to miss the crazy antics as well. */ + t6a.18
