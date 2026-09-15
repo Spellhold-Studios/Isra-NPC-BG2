@@ -1,0 +1,273 @@
+@0    = ~Isra pour BGII~
+@1    = ~Vous devez avoir Trone de Bhaal ou BG2: EE installe pour installer ISRA NPC pour BGII.~
+@2    = ~Contenu Isra CrossMod ~
+@3    = ~Veuillez installer ISRA NPC pour le composant principal BGII avant le contenu supplementaire.~
+
+
+/* ---------- *
+ *  Isra NPC  *
+ * ---------- */
+@1002 = ~Isra~
+@1003 = ~Quand on l'interroge sur son passé, Isra vous dit qu'elle est nouvellement intronisée chevalier de la Rose Écarlate, un ordre de paladins dédié à Sunie. Elle parle avec émotion de sa longue formation à Crimmor, la capitale des caravanes d'Amn, mais malgré sa nostalgie évidente, elle semble heureuse d'en être enfin loin et de découvrir le monde par elle-même.~
+
+@1005 = ~Je suis vraiment honorée d'être en votre compagnie.~[RH # IS001]
+@1006 = ~Je désapprouve certains des choix que vous avez faits.~[Rh # IS002]
+@1007 = ~Je ne tiens pas simplement à soutenir et regarder ceci plus longtemps.~[Rh # IS003]
+@1008 = ~Assez ! Je ne resterai pas dans ce groupe plus longtemps.~[Rh # IS004]
+@1009 = ~C'est nouveau... et pas totalement indésirable.~[RH # IS005]
+@1010 = ~Ces heures commencent à me porter.~[RH # IS006]
+@1011 = ~Si seulement nous avions des Lliirans parmi nous pour rire et oublier l'ennui.~[Rh # is007]
+@1012 = ~Pour la Dame aux Cheveux de Feu !~[Rh # is008]
+@1013 = ~Pour tout ce qui est bon !~[RH # IS009]
+@1014 = ~Pour la gloire de Sunie !~[Rh # is010]
+
+
+@1017 = ~Il me faut de l’aide d'un guérisseur, s'il vous plaît !~[RH # IS013]
+@1018 = ~Aussi charmant qu’est cet endroit ici, la civilisation commence à me manquer.~[RH # IS014]
+@1019 = ~Ah, la cité, dans toute sa magnificence... et son infamie.~[RH # IS015]
+@1020 = ~Je me demande quelles merveilles perdues nous pourrions trouver cachées ici.~[RH # IS016]
+@1021 = ~Toutes choses semblent possibles à la lumière du jour.~[RH # IS017]
+@1022 = ~C'est une belle nuit... du moins pour le moment.~[RH # IS018]
+@1023 = ~Je vous écoute.~[Rh # IS019]
+@1024 = ~De quoi avez-vous besoin?~[Rh # IS020]
+@1025 = ~Comment puis-je aider?~[RH # IS021]
+@1026 = ~Je suis prête.~[Rh # IS022]
+@1027 = ~Oui?~[Rh # IS023]
+@1028 = ~Oui, qu'y-a-t-il?~[RH # IS024]
+@1029 = ~Bien sûr.~[RH # IS025]
+@1030 = ~Très bien.~[Rh # IS026]
+@1031 = ~Comme vous voulez.~[RH # IS027]
+@1032 = ~Je ferai ce que vous dites.~[RH # IS028]
+@1033 = ~Oui, c'est bien ce que je pensais.~[Rh # is029]
+@1034 = ~Certainement.~[Rh # IS030]
+@1035 = ~Comme vous voudrez.~[Rh # IS031]
+
+
+@1038 = ~Ça ne marche pas du tout !~[rh#is034]
+@1039 = ~C’est plus que ce que je peux porter.~[rh#is035]
+@1040 = ~Hum?~[rh#is036]
+@1041 = ~Cela devrait s'avérer intéressant.~[RH # IS037]
+@1042 = ~Mon incantation...~[rh#is038]
+
+
+/* ----------- *
+ *  Creatures  *
+ * ----------- */
+@43   = ~Alia~
+@44   = ~Alia Ghadir~
+@45   = ~Rana~
+@46   = ~Rana Jysstev~
+@47   = ~Quentin~
+@48   = ~Quentin Jysstsev~
+@49   = ~Thug~
+@50   = ~Rat~
+@51   = ~Phedra~
+@52   = ~Gelion~
+@53   = ~Gelion Deymiare~
+@54   = ~Taren~
+@55   = ~Taren Zoar~
+@56   = ~Alim~
+@57   = ~Alim al-Makram~
+@58   = ~Ghislain~
+@59   = ~Lamia~
+@60   = ~Lamia Piègelarme~
+@61   = ~Butler~
+@62   = ~Messager~
+@63   = ~Corinna~
+@64   = ~Corinna Ghadir~
+@65   = ~Sir Evendur~
+@66   = ~Ilian~
+
+
+/* ------- *
+ *  Articles  *
+ * ------- */
+@67   = ~Anneau de famille Ghadir ~
+@68   = ~D'origine calishite, cet anneau appartient à la famille d'Isra depuis des générations. Il lui confère un bonus de +1 à tous les jets de sauvegarde et un bonus de +1 à la classe d'armure.
+
+STATISTIQUES:
+
+Capacités équipées:
+- Classe d'armure: +1
+- Jets de sauvegarde: +1
+
+Poids: 0 ~
+
+@69   = ~Manteau de roses ~
+@70   = ~Ce manteau, tissé par une prêtresse de Sunie, était destiné à un cadeau pour <CHARNAME> de Chateau-suif. Il accorde à son porteur un bonus de +1 au charisme ainsi que l'immunité à la confusion.
+
+STATISTIQUES:
+
+Capacités équipées:
+- Charisme: +1
+- Immunité à la confusion
+
+Poids: 3 ~
+
+@71   = ~Corps d'Isra ~
+@72   = ~Isra a été capturée par Bodhi et infectée par du vampirisme, vous forçant à la tuer. Il doit y avoir un moyen de la ramener à la vie, bien que vous ne sachiez pas ce que ce serait.~
+
+@73   = ~Écaille de dragon vert~
+@74   = ~L'armure d’écaille de dragon est de poids léger, solide et résistante à l'acide. En raison de ces propriétés, elle est très recherchée, mais la trouver sans la mort d’ un puissant dragon ancien est presque impossible. Il est généralement plus facile de chercher une armure existante, comme celle-ci. Il faut cependant être prudent en la portant à proximité de dragons, surtout verts.
+
+STATISTIQUES:
+
+Capacités équipées:
+- Résistance à l'acide: + 50%
+
+Classe d'armure: -1 (-4 contre les armes tranchantes, -2 contre les armes perforantes et les projectiles)
+Nécessite:
+Force : 8
+
+Poids: 30
+
+Non utilisable par:
+ Barde
+ Mage
+ Voleur
+ Moine
+ Barbare
+ Métamorphe
+ Archer
+ Belluaire
+ Traqueur
+ Kensaï ~
+
+@75   = ~Lettre~
+@76   = ~Cette note est claire, bien qu’un résidu sulfureux et crayeux y soit accroché. Son auteur se trouvait peut-être dans un laboratoire quelconque. On y lit :
+  
+Jysstev,
+
+On ne peut me défier aussi facilement que vous le souhaiteriez. Respectez mes souhaits ou votre femme en subira les conséquences.
+
+Gd ~
+
+@77   = ~États financiers de Gelion ~
+@78   = ~Ceci est une copie d'un grand livre répertoriant les transactions les plus récentes de Gelion Deymirere, un mage cagoulé qui a apparemment beaucoup traité dans le commerce illégal d'éléments magiques.~
+
+@79   = ~États financiers de Quentin ~
+@80   = ~Ceci est un registre des revenus de Quentin Jysstev, un noble accusé de contrebande d'objets magiques. Il faudra un certain temps pour examiner ces registres à la recherche de signes d'activités illégales.~
+
+@81   = ~Pichet de bière ~
+@82   = ~BIÈRE NOIRE DE LA TAVERNE DE LA BONTÉ MARINE ~
+@83   = ~L’amère bière noire, destinée à un cadeau pour le contrebandier Alim al-Makram.~
+@84   = ~Après la victoire du trône de Bhaal, Isra resta à Téthyr pendant un certain temps, où elle espérait aider à réparer les dommages causés pendant la crise de la lignée de Bhaal. Bien qu'elle ait rarement parlé des aspects les plus laids du conflit, ceux qui la connaissaient pensaient qu'elle ressentait le besoin d'expier le mal commis par inadvertance.  Cela n'a cependant pas réussi à décourager son moral et elle est devenue très populaire parmi l'aristocratie téthyrienne... et auprès de l'un de ses ménestrels en particulier, selon la rumeur. Néanmoins, son séjour à Téthyr prit fin brutalement lorsque ses relations avec Amn se dégradèrent. De retour au nord, à Crimmor, Isra renoua enfin avec l'Ordre de la Rose Écarlate. Aussi illustre que fût sa carrière ultérieure, aucune quête ne pouvait égaler celle entreprise dans sa jeunesse, et Isra se retira du service actif plus jeune qu'elle ne l'aurait souhaité. On raconte qu'elle finit par se lancer en politique, s'efforçant d'introduire un peu de compassion dans un système qui en était malheureusement dépourvu. Elle ne se maria jamais, mais si l'on en croit les rumeurs athkatlanienes, elle souffrit rarement de solitude. ~
+
+@9001 = ~[Uu]sable[ %tab%]+[Bb]y[ %tab%]*:~
+@9002 = ~\(Not[ %tab%]+\|Un\)[Uu]sable[ %tab%]+[Bb]y[ %tab%]*:~
+
+
+/* ----------- *
+ *  Epilogues  *
+ * ----------- */
+@85   = ~Après leur combat victorieux pour le trône de Bhaal, Isra et <CHARNAME> retournèrent brièvement en Amn, où Isra put enfin faire découvrir à son amant sa ville d'adoption, Crimmor. Ce moment de calme fut de courte durée, cependant, car Isra ne parvenait pas à se défaire du sentiment d'avoir laissé leur travail à Téthyr inachevé. Espérant contribuer à réparer les dégâts causés par la crise des rejetons de Bhaal, ils retournèrent au sud et, malgré un accueil initialement froid de la Couronne, finirent par gagner en estime au sein du royaume... du moins jusqu'à ce que les relations avec Amn se dégradent. Ils retournèrent ensuite au nord, à Crimmor, où Isra renoua enfin avec l'Ordre de la Rose Écarlate. <CHARNAME> fut également très bien accueilli par les paladins sunites, et la légende raconte qu'il accompagna Isra dans plusieurs missions à leur demande. Aussi peu conventionnelle que fût leur histoire d'amour durant ces années, leur engagement mutuel ne fit que grandir et, après leur retraite du service actif, ils se marièrent à Athkatla. Le père d'Isra se prit immédiatement d'affection pour son nouveau mari, déplorant seulement qu'ils ne se soient pas mariés des années plus tôt. Plus poignante encore fut la présence inattendue de sa sœur aînée Rana au mariage, et elles commencèrent à entreprendre les prémices d'une relation très endommagée. On raconte qu'Isra se lança finalement en politique, s'efforçant d'apporter un peu de compassion dans un système qui en était malheureusement dépourvu. Ce qu'il advint finalement d'Isra et de <CHARNAME>, cependant, reste inconnu.~ ~Après leur victoire au Trône de Bhaal, Isra et <CHARNAME> retournèrent brièvement en Amn, où Isra put enfin faire découvrir à son amante sa ville d'adoption, Crimmor. Ce moment de calme fut de courte durée, cependant, car Isra ne parvenait pas à se défaire du sentiment d'avoir laissé leur travail à Téthyr inachevé. Espérant contribuer à réparer les dégâts causés par la crise des rejetons de Bhaal, elles retournèrent au sud et, malgré un accueil initialement froid de la Couronne, finirent par gagner en estime au sein du royaume… du moins jusqu'à ce que les relations avec Amn se dégradent. Elles retournèrent ensuite au nord, à Crimmor, où Isra renoua enfin avec l'Ordre de la Rose Écarlate. <CHARNAME> fut également très bien accueilli par les paladins sunites, et la légende raconte qu'elle accompagna Isra dans plusieurs missions à leur demande. Aussi peu conventionnelle que fût leur histoire d'amour durant ces années, leur engagement mutuel ne fit que grandir et, après leur retraite du service actif, elles se marièrent à Athkatla. Le père d'Isra se prit immédiatement d'affection pour sa nouvelle épouse, déplorant seulement qu'elles ne se soient pas mariées des années plus tôt. Plus poignante encore fut la présence inattendue de sa sœur aînée Rana au mariage, et elles commencèrent à entreprendre les prémices d'une relation très endommagée. On raconte qu'Isra se lança finalement en politique, s'efforçant d'apporter un peu de compassion dans un système qui en était malheureusement dépourvu. Ce qu'il advint finalement d'Isra et de <CHARNAME>, cependant, resta inconnu.~
+@86   = ~Après leur combat victorieux pour le trône de Bhaal, Isra et <CHARNAME> retournèrent brièvement en Amn, où Isra put enfin faire découvrir à son amant sa ville d'adoption, Crimmor. Ce moment de calme fut de courte durée, cependant, car Isra ne parvenait pas à se défaire du sentiment d'avoir laissé leur travail à Téthyr inachevé. Espérant contribuer à réparer les dégâts causés par la crise des rejetons de Bhaal, ils retournèrent au sud et, malgré un accueil initialement froid de la Couronne, finirent par gagner en estime au sein du royaume... du moins jusqu'à ce que les relations avec Amn se dégradent. Ils retournèrent ensuite au nord, à Crimmor, où Isra renoua enfin avec l'Ordre de la Rose Écarlate. <CHARNAME> fut également très bien accueilli par les paladins sunites, et la légende raconte qu'il accompagna Isra dans plusieurs missions à leur demande. Aussi peu conventionnelle que fût leur histoire d'amour durant ces années, leur engagement mutuel ne fit que grandir et, après leur retraite du service actif, ils se marièrent à Athkatla. Bien que le père d'Isra ne se soit pas montré aussi bienveillant envers son nouveau gendre, sa désapprobation fut plus qu'éclipsée par la présence de Rana, la sœur aînée d'Isra, au mariage. Bien qu'il ait fallu des années pour réparer complètement leur relation endommagée, les premiers pas s'avérèrent plus faciles que prévu. On raconte qu'Isra se lança finalement en politique, s'efforçant d'apporter un peu de compassion dans un système qui en était malheureusement dépourvu. Ce qu'il advint finalement d'Isra et de <CHARNAME>, cependant, reste inconnu.~ ~Après leur victoire au Trône de Bhaal, Isra et <CHARNAME> retournèrent brièvement en Amn, où Isra put enfin faire découvrir à son amante sa ville d'adoption, Crimmor. Ce moment de calme fut de courte durée, cependant, car Isra ne parvenait pas à se défaire du sentiment d'avoir laissé leur travail à Téthyr inachevé. Espérant contribuer à réparer les dégâts causés par la crise des rejetons de Bhaal, elles retournèrent au sud et, malgré un accueil initialement froid de la Couronne, finirent par gagner en estime au sein du royaume... du moins jusqu'à ce que les relations avec Amn se dégradent. Elles retournèrent ensuite au nord, à Crimmor, où Isra renoua enfin avec l'Ordre de la Rose Écarlate. <CHARNAME> fut également très bien accueilli par les paladins sunites, et la légende raconte qu'elle accompagna Isra dans plusieurs missions à leur demande. Aussi peu conventionnelle que fût leur histoire d'amour durant ces années, leur engagement mutuel ne fit que grandir et, après leur retraite du service actif, elles se marièrent à Athkatla. Bien que le père d'Isra ne se soit pas montré aussi bienveillant envers sa nouvelle belle-fille, sa désapprobation fut plus qu'éclipsée par la présence de Rana, la sœur aînée d'Isra, au mariage. Bien qu'il ait fallu des années pour réparer complètement leur relation endommagée, les premiers pas s'avérèrent plus faciles que prévu. On raconte qu'Isra se lança finalement en politique, s'efforçant d'apporter un peu de compassion dans un système qui en était malheureusement dépourvu. Ce qu'il advint finalement d'Isra et de <CHARNAME>, cependant, resta inconnu.~
+@87   = ~Après leur combat victorieux pour le trône de Bhaal, Isra et <CHARNAME> retournèrent brièvement en Amn, où Isra put enfin faire découvrir à son amant sa ville d'adoption, Crimmor. Ce moment de calme fut de courte durée, cependant, car Isra ne parvenait pas à se défaire du sentiment d'avoir laissé leur travail à Téthyr inachevé. Espérant contribuer à réparer les dégâts causés par la crise des rejetons de Bhaal, ils retournèrent au sud et, malgré un accueil initialement froid de la Couronne, finirent par gagner en estime au sein du royaume... du moins jusqu'à ce que les relations avec Amn se dégradent. Ils retournèrent ensuite au nord, à Crimmor, où Isra renoua enfin avec l'Ordre de la Rose Écarlate. Les années suivantes furent difficiles pour Isra et <CHARNAME>, et ils ne se voyaient pas autant qu'ils l'auraient souhaité. Bien que leur relation ait été parfois tendue, elle ne fut jamais complètement éteinte et, lorsque Isra se retira du service actif, ils s'efforcèrent de retrouver le bonheur des débuts de leur liaison. Sans surprise, peut-être, pour un couple presque certainement béni par Sunie Cheveux de Feu, ils réussirent et se marièrent finalement à Athkatla. Le père d'Isra se prit immédiatement d'affection pour son nouveau mari, déplorant seulement qu'ils ne se soient pas mariés des années plus tôt. Plus poignante encore fut la présence inattendue de sa sœur aînée Rana au mariage, et elles commencèrent à entreprendre les prémices d'une relation très endommagée. On raconte qu'Isra se lança finalement en politique, s'efforçant d'apporter un peu de compassion dans un système qui en était malheureusement dépourvu. Ce qu'il advint finalement d'Isra et de <CHARNAME>, cependant, reste inconnu.~ ~Après leur combat victorieux pour le trône de Bhaal, Isra et <CHARNAME> retournèrent en Amn pendant une courte période, où Isra put finalement montrer son amante autour de sa ville d'adoption de Crimmor. Cependant, le moment du calme ne dura pas longtemps, car Isra ne pouvait pas déloger le sentiment qu'elles avaient laissé leur travail à Téthyr inachevé. Espérant aider à réparer les dommages causés pendant la crise de la lignée de Bhaal, elles revinrent vers le sud, et malgré un premier accueil mesuré de la part de la Couronne, elles devinrent finalement bien considérées dans le royaume... du moins jusqu'à ce que les relations avec l’Amn se détériorent. Elles revinrent vers le nord à Crimmor, où Isra renouvela finalement ses liens avec l'ordre de la Rose Écarlate Les années suivantes furent difficiles pour Isra et <CHARNAME>, et elles ne se voyaient pas autant qu'elles l'auraient souhaité. Bien que leur relation ait été parfois tendue, elle ne fut jamais complètement éteinte et, lorsque Isra se retira du service actif, elles s'efforcèrent de retrouver le bonheur des débuts de leur liaison. Sans surprise, peut-être, pour un couple presque certainement béni par Sunie aux Cheveux de Feu, elles réussirent et se marièrent finalement à Athkatla. Le père d'Isra se prit immédiatement d'affection pour sa nouvelle épouse, déplorant seulement qu'elles ne se soient pas mariées des années plus tôt. Plus poignante encore fut la présence inattendue de sa sœur aînée Rana au mariage, et elles commencèrent à entreprendre les prémices d'une relation très endommagée. On raconte qu'Isra se lança finalement en politique, s'efforçant d'apporter un peu de compassion dans un système qui en était malheureusement dépourvu. Ce qu'il advint finalement d'Isra et de <CHARNAME>, cependant, resta inconnu.~
+@88   = ~Après leur combat victorieux pour le trône de Bhaal, Isra et <CHARNAME> retournèrent brièvement en Amn, où Isra put enfin faire découvrir à son amant sa ville d'adoption, Crimmor. Ce moment de calme fut de courte durée, cependant, car Isra ne parvenait pas à se défaire du sentiment d'avoir laissé leur travail à Téthyr inachevé. Espérant contribuer à réparer les dégâts causés par la crise des rejetons de Bhaal, ils retournèrent au sud et, malgré un accueil initialement froid de la Couronne, finirent par gagner en estime au sein du royaume... du moins jusqu'à ce que les relations avec Amn se dégradent. Ils retournèrent ensuite au nord, à Crimmor, où Isra renoua enfin avec l'Ordre de la Rose Écarlate. Les années suivantes furent difficiles pour Isra et <CHARNAME>, et ils ne se voyaient pas autant qu'ils l'auraient souhaité. Bien que leur relation ait été parfois tendue, elle ne fut jamais complètement éteinte et, lorsque Isra se retira du service actif, ils s'efforcèrent de retrouver le bonheur des débuts de leur liaison. Sans surprise, peut-être, pour un couple presque certainement béni par Sunie Cheveux de Feu, ils réussirent et se marièrent finalement à Athkatla. Bien que le père d'Isra ne se soit pas montré aussi bienveillant envers son nouveau gendre, sa désapprobation fut plus qu'éclipsée par la présence de Rana, la sœur aînée d'Isra, au mariage. Bien qu'il ait fallu des années pour réparer complètement leur relation endommagée, les premiers pas s'avérèrent plus faciles que prévu. On raconte qu'Isra se lança finalement en politique, s'efforçant d'apporter un peu de compassion dans un système qui en était malheureusement dépourvu. Ce qu'il advint finalement d'Isra et de <CHARNAME>, cependant, reste inconnu.~ ~Après leur combat victorieux pour le trône de Bhaal, Isra et <CHARNAME> retournèrent en Amn pendant une courte période, où Isra put finalement montrer son amante autour de sa ville d'adoption de Crimmor. Cependant, le moment du calme ne dura pas longtemps, car Isra ne pouvait pas déloger le sentiment qu'elles avaient laissé leur travail à Téthyr inachevé. Espérant aider à réparer les dommages causés pendant la crise de la lignée de Bhaal, elles revinrent vers le sud, et malgré un premier accueil mesuré de la part de la Couronne, elles devinrent finalement bien considérées dans le royaume... du moins jusqu'à ce que les relations avec l’Amn se détériorent. Elles revinrent vers le nord à Crimmor, où Isra renouvela finalement ses liens avec l'ordre de la Rose Écarlate Les années suivantes furent difficiles pour Isra et <CHARNAME>, et elles ne se voyaient pas autant qu'elles l'auraient souhaité. Bien que leur relation ait été parfois tendue, elle ne fut jamais complètement éteinte et, lorsque Isra se retira du service actif, elles s'efforcèrent de retrouver le bonheur des débuts de leur liaison. Sans surprise, peut-être, pour un couple presque certainement béni par Sunie aux Cheveux de Feu, elles réussirent et se marièrent finalement à Athkatla. Bien que le père d'Isra ne se soit pas montré aussi bienveillant envers sa nouvelle belle-fille, sa désapprobation fut plus qu'éclipsée par la présence de Rana, la sœur aînée d'Isra, au mariage. Bien qu'il ait fallu des années pour réparer complètement leur relation endommagée, les premiers pas s'avérèrent plus faciles que prévu. On raconte qu'Isra se lança finalement en politique, s'efforçant d'apporter un peu de compassion dans un système qui en était malheureusement dépourvu. Ce qu'il advint finalement d'Isra et de <CHARNAME>, cependant, resta inconnu.~
+@89   = ~Après l'ascension de <CHARNAME>, Isra resta à Tethyr pendant un certain temps, où elle espérait aider à réparer les dommages causés pendant la crise de la lignée de Bhaal. Bien qu’attristé par le départ de son ancien amant, elle trouva un degré de réconfort dans son travail et devint rapidement très populaire parmi l'aristocratie téthyrienne... du moins jusqu'à ce que les relations avec l’Amn se détériorent. De retour au nord à Crimmor, Isra renouvela finalement ses liens avec l'ordre de la Rose Écarlate. Aussi illustre que soit sa carrière, aucune quête ne pouvait se comparer à celle entreprise dans sa jeunesse, et Isra prit sa retraite du service actif à un âge plus jeune qu'elle ne l’aurait souhaité. On dit qu'Isra rentra finalement en politique, s’efforçant d'introduire un peu de compassion dans un système qui en est malheureusement dépourvu. Bien qu'elle se souvenait de <CHARNAME> avec émotion, Isra n'eut jamais été du genre à vivre seule en mémoire, Et ses diverses romances devinrent un sujet préféré des potins d'Athkatla dans les années à venir.~
+
+/* =============== *
+ *  WeiDU prompts  *
+ * =============== */
+@-1000= "Le mod %TP2_FILE_NAME% contient"
+@-1001= "composants optionnels distincts.
+Pour gagner du temps, vous pouvez choisir ce que vous souhaitez faire d'eux
+au niveau general plutot que de repondre aux questions pour chacun.
+"
+@-1002= "Que faut-il faire de tous les composants qui NE sont PAS ENCORE installes ?
+Les [I]nstaller, les [S]auter, dem[A]nder pour chacun ? "
+@-1003= "Que faut-il faire de tous les composants qui sont DEJA installes ?
+Les [R]einstaller, les s[U]pprimer, les [S]auter, dem[A]nder pour chacun ? "
+
+@-1004= "S'IL VOUS PLAIT, envoyez par e-mail le fichier"
+@-1005= "a"
+
+@-1006= "Installer le composant ["
+@-1007= "] ?
+[R]einstaller, co[N]server, s[U]pprimer ou [Q]uitter ? "
+@-1008= "] ?
+[I]nstaller, [N]e pas installer ou [Q]uitter ? "
+
+@-1009= "Entrez une partie du nom du module : "
+
+@-1010= "Reinstallation du composant ["
+@-1011= "] "
+@-1012= "Reinstallation dans la langue"
+
+@-1013= "Suppression de l'ancienne installation de ["
+@-1014= "] au prealable..."
+@-1015= "SUPPRESSION REUSSIE DE L'ANCIEN"
+
+@-1016= "Installation en cours"
+@-1017= "ERREUR pendant l'installation de ["
+@-1018= "], retour a l'etat anterieur"
+@-1019= "INSTALLATION REUSSIE"
+@-1020= "Saute"
+@-1021= "Suppression de ["
+@-1022= "] (composant #"
+@-1023= ")"
+@-1024= "SUPPRESSION REUSSIE DE ["
+
+@-1025= "] ?
+[R]einstaller, co[N]server, s[U]pprimer, [Q]uitter ou choisir un parmi :"
+@-1026= "] ?
+[N]e pas installer, [Q]uitter ou choisir un parmi :"
+@-1027= " (installe actuellement)"
+
+@-1028= "Souhaitez-vous afficher les composants de ["
+@-1029= "] ?
+[Y]Oui, [N]on ? "
+
+@-1030= "] ?
+choisir un parmi :"
+@-1031= "] ?
+[R]einstaller, co[N]server, [Q]uitter ou choisir un parmi :"
+@-1032= "INSTALLATION ECHOUEE A CAUSE D'ERREURS"
+@-1033= "INSTALLATION AVEC DES ALERTES"
+@-1034= "Souhaitez-vous afficher les instructions (ReadMe) ? [Y]Oui [N]on"
+@-1035= "Dans la langue"
+
+@-1036= "Saute le GROUPE ["
+@-1037= "] pour cause d'absence des pre-requis."
+
+@-1038= "dem[A]nder pour chaque composant, tout [S]auter, ou choisir une selection pre-definie :"
+@-1039= "dem[A]nder pour chaque composant, [R]einstaller la configuration courante, tout s[U]pprimer, tout [S]auter, ou choisir une selection pre-definie :"
+
+@-1040= "
+Veuillez choisir la langue dans laquelle vous souhaitez jouer au jeu.
+Si par la suite vous desirez jouer au jeu dans une langue differente, il vous
+faudra editer le fichier weidu.conf et reinstaller vos mods.
+"
+@-1041= "Tcheque"
+@-1042= "Allemand"
+@-1043= "Anglais"
+@-1044= "Espagnol"
+@-1045= "Francais"
+@-1046= "Italien"
+@-1047= "Polonais"
+@-1048= "Portugais"
+@-1049= "Turc"
+@-1050= "Japonais"
+@-1051= "Coreen"
+@-1052= "Chinois simplifie"
+@-1053= "Russe"
+@-1054= "Ukrainien"
+
+@-1060= "
+Ce jeu est disponible en plusieurs langues mais WeiDU ne sait pas laquelle a ete choisie quand ce mod a ete installe.
+
+Veuillez indiquer quelle langue du jeu a ete utilisee quand vous avez installe ce mod. Votre choix servira jusqu'a ce que WeiDU s'arrete mais ne sera pas memorise.
+"
+@-1061= "
+Utilisation de"
+@-1062= " et "
+
+@-1063= "INSTALLATION ABANDONNEE"
+@-1064= "Abandon de l'installation de ["
+@-1065= "], retour a l'etat anterieur"
+
+
+
+
+
+

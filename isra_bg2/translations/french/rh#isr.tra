@@ -1,0 +1,271 @@
+@0 = ~Ne t’attends pas à ce que je croie que tu ne sais rien de cette affaire, Alia.~ [rh#is100]
+@1 = ~Ce que je sais n'est pas important. Le fait que tu perdes ton temps là-dessus... tu es un chevalier maintenant, Isra. Tu as sûrement des choses plus importantes à te soucier.~
+@2 = ~Elle est aussi ma sœur.~
+@3 = ~Oui, et il t'a fallu combien d'années pour t'en souvenir ?~
+@4 = ~Je comprends que tu sois inquiète, mais elle est capable de se débrouiller seule. Elle l'a fait jusqu'à présent.~
+@5 = ~Les preuves suggèrent certainement le contraire.~
+@6 = ~Izzy, laisse tomber. Les Jysstev ne sont pas aussi mauvais que tu le penses. Même celui qu'elle a épousé.~
+@7 = ~Alors tu ne me diras rien ? Rien du tout ? Si la situation est aussi désespérée que ce que j'ai entendu dire, c'est incroyablement irresponsable de ta part... ~
+@8 = ~Oui, eh bien, ça ne doit plus être une grande surprise maintenant.~
+@9 = ~Retourne à Crimmor, Izzy. Si tu continues comme ça, tu risques de ne pas aimer ce que tu trouveras.~
+@10 = ~Tu sais que je ne peux pas faire ça. Il y a quelque chose qui cloche vraiment, même si tu refuses de l'admettre.~
+@11 = ~D'accord. Fais comme tu veux, mais ne sois pas surprise si les Jysstev ne seront pas ravis de te voir.~
+@12 = ~Je ne peux pas imaginer que leur accueil soit plus froid que le tien.~
+@13 = ~J'espère que vous avez apprécié le spectacle.~
+@14 = ~Désolé de vous importuner. Isra était une amie à moi dans le Nord.~ ~Désolée de vous importuner. Isra était une amie à moi dans le Nord.~
+@15 = ~Ce n'est peut-être pas mon rôle, mais puis-je faire quelque chose pour aider ?~
+@16 = ~C'était clairement assez bruyant. Je vais y aller maintenant.~
+@17 = ~Dans le nord ? Hmm. Vous devez être <CHARNAME>, alors. Intéressant.~
+@18 = ~Si vous êtes déterminé à vous impliquer, je n'essaierai certainement pas de vous en empêcher, mais le mieux que vous puissiez faire est de vous rendre au domaine et de convaincre Izzy d'arrêter ses bêtises. Peut-être même qu'elle écouterait.~ ~Si vous êtes déterminée à vous impliquer, je n'essaierai certainement pas de vous en empêcher, mais le mieux que vous puissiez faire est de vous rendre au domaine et de convaincre Izzy d'arrêter ses bêtises. Peut-être même qu'elle écouterait.~
+@19 = ~Une affaire de famille
+
+J'ai croisé Isra dans l'Antre des Sept Vaux, mais elle n'a pas semblé me remarquer. Elle semble être mêlée à une intrigue impliquant sa sœur et la puissante famille Jysstev. Je vais devoir envisager de rendre visite à leur domaine dans le Quartier du Gouvernement si je veux en savoir plus.~
+@20 = ~Ah... non. Non, on a déjà bien trop d'aide en ce moment.~
+@21 = ~Si vous êtes déterminé à vous impliquer, le mieux serait de vous rendre au domaine et de convaincre ma sœur d'arrêter ses bêtises, même si je ne pense pas qu'elle vous écoutera.~ ~Si vous êtes déterminée à vous impliquer, le mieux serait de vous rendre au domaine et de convaincre ma sœur d'arrêter ses bêtises, même si je ne pense pas qu'elle vous écoutera.~
+@22 = ~Une affaire de famille
+
+Il semblerait que je sois tombé sur une intrigue impliquant la puissante famille Jysstev. Je vais devoir envisager de rendre visite à leur domaine dans le Quartier du Gouvernement si je veux en savoir plus.~
+@23 = ~Merveilleux.~
+@24 = ~Attendez ! C'est... c'est juste un gros malentendu.~
+@25 = ~Vous là-bas ! Aidez-moi, s'il vous plaît !~
+@26 = ~Bon sang ! Ce satané sorcier ne va pas apprécier les complications. Tuez-les tous !~
+@27 = ~Merci, seigneur... merci. Vous m'avez très probablement sauvé la vie.~ ~Merci, dame... merci. Vous m'avez très probablement sauvé la vie.~
+@28 = ~Je... je ne m'attends pas à une autre attaque, mais si vous pouviez m'escorter jusqu'au domaine Jysstev, je vous en serais très reconnaissante.~
+@29 = ~Ce serait avec plaisir.~
+@30 = ~De quelle gratitude parlons-nous exactement ?~
+@31 = ~Je n'ai pas envie de m'impliquer davantage dans cette histoire, ma dame.~
+@32 = ~Encore une fois, merci. Le domaine est juste au coin de la rue, veuillez me suivre.~
+@33 = ~Une affaire de famille
+
+J'ai accepté d'escorter Rana Jysstev, une noble que j'ai sauvée de plusieurs voyous, jusqu'à son domaine. Peut-être que quelqu'un là-bas acceptera de m’expliquer précisément pourquoi elle est menacée.~
+@34 = ~Mon mari voudra sûrement vous récompenser pour votre aide. Le domaine est juste au coin de la rue, veuillez me suivre.~
+@35 = ~Bien sûr. Très bien, étranger. Bonne journée.~ ~Bien sûr. Très bien, étrangère. Bonne journée.~
+@36 = ~Une affaire de famille
+
+J'ai sauvé Rana Jysstev de plusieurs voyous, même si j'ai décidé de ne plus m'impliquer dans les intrigues de sa famille.~
+@37 = ~Rana ? Par les dieux, tu saignes ! Tu devrais savoir qu'il vaut mieux ne pas fréquenter de telles personnes...~
+@38 = ~Calme-toi, Quentin. Ce n'est pas ce que tu crois. Ces gens m'ont sauvé la vie.~
+@39 = ~Calme-toi, Quentin. Ce n'est pas ce que tu crois. Cet homme m'a sauvé la vie.~ ~Calme-toi, Quentin. Ce n'est pas ce que tu crois. Cette femme m'a sauvé la vie.~
+@40 = ~Hmph. Si tu avais tenu compte de l'avertissement de ta sœur...~
+@41 = ~En effet. Que s'est-il passé, Rana ? Tu m'as dit que tu n'avais pas besoin d'escorte. Tu as insisté sur le fait que les rumeurs de problèmes étaient exagérées.~
+@42 = ~Voici Athkatla. Je vais devoir engager de nouveaux gardes. J'ai dit que je n'avais pas besoin de toi pour me surveiller, et je le pensais vraiment.~
+@43 = ~Ta sœur essaie seulement de t'aider, Rana.~
+@44 = ~Vraiment. Je ne suis pas sûre de t'avoir déjà entendu la défendre.~
+@45 = ~Ce n'est pas le moment de te ronger les sangs. Ta vie est clairement en danger, et nous ne pouvons pas continuer à faire comme si ça allait disparaître comme ça.~
+@46 = ~Isra, si tu as quelque chose à dire, dis-le. Je suis lassée des regards incessants.~
+@47 = ~Je n'ai plus grand-chose à dire maintenant que je ne l'ai déjà fait.~
+@48 = ~Toutes ces querelles internes peuvent sûrement attendre un meilleur moment.~
+@49 = ~Je suis désolée, <CHARNAME>. Tu as sans doute d'autres affaires à régler. Quentin peut te donner une récompense, si tu en as besoin.~
+@50 = ~Oui, bien sûr. J'espère que cela suffira.~
+@51 = ~<CHARNAME> ? Par les dieux, c'est toi. Je suis désolée... après le voyage mouvementé d'hier soir depuis Crimmor, j'ai du mal à réfléchir clairement.~ [rh#is101]
+@52 = ~Je ne sais pas pourquoi tu es à Athkatla, mais louée soit Sunie. Ma sœur... visiblement, tout ne va pas bien ici.~
+@53 = ~Isra, si tu as besoin d'aide, il suffit de demander.~
+@54 = ~Que se passe-t-il exactement ?~
+@55 = ~D'accord. Bon, bonne chance. À bientôt.~
+@56 = ~Je vous suis profondément reconnaissante, mon seigneur. Si vous n’aviez pas été là... je n’ose même pas penser ce qui serait arrivé.~ ~Je vous suis profondément reconnaissante, ma dame. Si vous n’aviez pas été là... je n’ose même pas penser ce qui serait arrivé.~[rh#is102]
+@57 = ~Si vous avez besoin d'aide, n'hésitez pas à me le demander.~
+@58 = ~C'est très gentil à vous.~
+@59 = ~Quentin, pourriez-vous m'expliquer la situation ? J'aimerais entendre toute l'histoire moi-même.~
+@60 = ~Quentin, pourriez-vous m'expliquer la situation ? J'aimerais entendre toute l'histoire moi-même.~
+@61 = ~<CHARNAME>, ta compagnie actuelle... malgré toute ma confiance en toi, je préfère me passer de toute aide. Du moins pour le moment.~
+@62 = ~Vous en avez déjà fait plus qu'assez, mon seigneur, je vous l'assure. Bonne journée.~ ~Vous en avez déjà fait plus qu'assez, ma dame, je vous l'assure. Bonne journée.~
+@63 = ~Une affaire de famille
+
+J'ai été payé pour mes services à la famille Jysstev. Ils ne semblent plus avoir besoin de mon aide.~
+@64 = ~Vous n'avez plus besoin de vous préoccuper de rien, mon seigneur. Votre aide a été appréciée.~ ~Vous n'avez plus besoin de vous préoccuper de rien, ma dame. Votre aide a été appréciée.~
+@65 = ~Bien sûr. C'était un plaisir de vous revoir, ma dame. Si vous voulez bien m'excuser, il y a des choses que je dois vérifier.~
+@66 = ~Bien sûr. Votre aide est appréciée, mon seigneur. Bonne journée.~ ~Bien sûr. Votre aide est appréciée, ma dame. Bonne journée.~
+@67 = ~Si je le dois. Les hommes que vous avez rencontrés aujourd’hui, <CHARNAME>... leur attaque n'était pas totalement inattendue. Ma femme et moi recevons des lettres de menaces depuis plusieurs semaines.~
+@68 = ~Je suppose qu'un rival en affaires tente de nous intimider, mais je ne saurais dire de qui il s'agit précisément.~
+@69 = ~Quentin, je peux m'en occuper moi-même. Ce n'est vraiment pas nécessaire.~
+@70 = ~J'ai bien peur que si.~
+@71 = ~J'ai l'intention de me renseigner moi-même. Si tu souhaites m'aider, <CHARNAME>... sache que je serais ravi de ta compagnie.~
+@72 = ~J'ai l'intention d'enquêter moi-même. Si vous souhaitez m'aider... vous êtes évidemment déjà impliqué de toute façon.~ ~J'ai l'intention d'enquêter moi-même. Si vous souhaitez m'aider... vous êtes évidemment déjà impliquée de toute façon.~
+@73 = ~Je serais ravi de vous aider.~ ~Je serais ravie de vous aider.~
+@74 = ~Nous pouvons au moins examiner la situation.~
+@75 = ~Je n'ai vraiment pas le temps pour le moment.~
+@76 = ~Je suis ravi de l'apprendre.~
+@77 = ~Je vois. Je vous remercie quand même. Adieu.~
+@78 = ~Alors c'est réglé.~
+@79 = ~<CHARNAME>, voici une des lettres que nous avons reçues. Les initiales GD... ce n'est pas grand-chose, mais elles vous mèneront peut-être au responsable de ces attaques.~
+@80 = ~Merci, et que les dieux soient avec vous.~
+@81 = ~Une affaire de famille
+
+J'ai décidé d'aider Quentin Jysstev à découvrir qui menace sa famille. La seule preuve qu'il a accepté de partager était une lettre signée des initiales GD. Je devrai peut-être me renseigner ailleurs.~
+@82 = ~Je vous suis reconnaissante de votre aide, mon seigneur, mais vous avez sûrement vos propres problèmes à régler.~ ~Je vous suis reconnaissante de votre aide, ma dame, mais vous avez sûrement vos propres problèmes à régler.~  
+@83 = ~Merci encore pour votre aide, mon seigneur.~ ~Merci encore pour votre aide, ma dame.~
+@84 = ~Une aide supplémentaire ne sera pas nécessaire, mon seigneur.~ ~Une aide supplémentaire ne sera pas nécessaire, ma dame.~
+@85 = ~Comment puis-je vous aider ?~ [rh#is021]
+@86 = ~J'ai changé d'avis concernant mon implication.~
+@87 = ~Peu importe.~
+@88 = ~Oui ?~
+@89 = ~Votre aide est appréciée.~
+@90 = ~Qu'y-a-t-il ?~
+@91 = ~Merci encore.~
+@92 = ~Ce n'est pas exactement de cette façon que j'aurais souhaité que tu rencontres ma famille, mais si tu n’avais pas été là... je n'ose même pas y penser, <CHARNAME>.~ [rh#is103]
+@93 = ~Je viens tout juste d'arriver à Athkatla, et apparemment ce n’est pas trop tôt. Quand j'ai appris la situation difficile de ma sœur... il faudra un certain temps avant que les écuries de Crimmor ne me prêtent un autre cheval, j'en ai bien peur.~
+@94 = ~Tu n'as pas tué la pauvre bête, j'espère.~
+@95 = ~Je suis content de te revoir quand même, Isra.~ ~Je suis contente de te revoir quand même, Isra.~
+@96 = ~Au moins, maintenant, je sais que tu disais la vérité sur les problèmes de ta famille.~
+@97 = ~Je vous remercie d'avance, mon seigneur, et je m'excuse pour la gêne occasionnée. Mes problèmes de famille... vraiment, c'est gentil de votre part de vous en mêler.~ ~Je vous remercie d'avance, ma dame et je m'excuse pour la gêne occasionnée. Mes problèmes de famille... vraiment, c'est gentil de votre part de vous en mêler.~[rh#is104]
+@98 = ~Pardonnez mon impolitesse... Je devrais au moins me présenter correctement. Je suis Isra Ghadir, de l'Ordre de la Rose Écarlate.~
+@99 = ~Mes fonctions ne m'amènent pas souvent à Athkatla, mais quand j'ai appris la situation difficile de ma sœur... il faudra un certain temps avant que les écuries de Crimmor ne me prêtent un autre cheval, j'en ai bien peur.~
+@100 = ~C'est un plaisir de vous rencontrer, ma dame.~
+@101 = ~La Rose Écarlate ? Qu'est-ce que c'est ?~
+@102 = ~Un Ordre ? Des Fonctions ? Par tous les dieux, ai-je accidentellement laissé une paladine entrer dans mon groupe ?~
+@103 = ~Non, je ne l'ai pas fait... mais seulement parce que je l'ai soignée ensuite.~
+@104 = ~(sourire) Et moi aussi, même si je doute que nous ayons le temps de nous réunir convenablement pour l'instant.~
+@105 = ~Non... non, je ne l'ai pas fait, mais ce n'est pas le moment de se plaindre.~
+@106 = ~C'est tout à fait réciproque, je vous l'assure.~
+@107 = ~C'est un ordre de paladins dédiés à Sunie Cheveux-de-Feu. J'aimerais beaucoup le décrire plus en détail, mais ce n'est probablement pas le moment pour ce genre de choses.~
+@108 = ~Si vous continuez à faire preuve d'aussi mauvaises manières, vous n'aurez pas à vous inquiéter de votre... erreur bien longtemps.~
+@109 = ~Viens, j'aimerais jeter un œil à ces assassins avant de tenter de déchiffrer cette lettre. J'espère qu'ils ont également laissé des indices sur l'identité de leur employeur.~
+@110 = ~Ces hommes... Je suis sûr de les avoir déjà vus.~ [rh#is105]
+@111 = ~Oh, oui. Ils fréquentaient autrefois l'Antre des Sept Vaux. Je devine très bien maintenant comment ils gagnaient leur vie.~
+@112 = ~Peut-être devrions-nous rendre visite à Patricia à la taverne... elle en saura peut-être plus sur eux.~
+@113 = ~Une affaire de famille
+
+Isra pense que les agresseurs de Rana ont peut-être fréquenté l'Antre des Sept Vaux. J'espère que l'aubergiste pourra me dire qui ils étaient.~
+@114 = ~Je me demandais si vous pouviez me dire quelque chose sur plusieurs de vos anciens clients.~
+@115 = ~Anciens, dîtes-vous ? Eh bien, ce n'est pas étonnant. Il y en a une poignée que je n'ai pas vus récemment, Dieu merci.~
+@116 = ~Ils préféraient souvent ce coin du fond, si je me souviens bien. J'ai bien peur de ne pas me souvenir de leurs noms.~
+@117 = ~Moi non plus, même si je crois savoir de qui vous parlez. Que leur voulez-vous ?~
+@118 = ~Ils ont attaqué quelqu'un. Je veux savoir pourquoi.~
+@119 = ~Avaient-ils mentionné quelque chose d'étrange récemment ?~
+@120 = ~Savez-vous s'ils travaillaient pour quelqu'un ?~
+@121 = ~Vraiment ? Ce n'est pas si surprenant.~
+@122 = ~À bien y penser, l'un d'eux s'était mis à parler des Mages Cagoulés, même s'il était ivre. Leurs poches bien remplies, bien sûr.~
+@123 = ~Il n'a pas été assez stupide pour nommer le mage, mais s'ils se sont attiré des ennuis, je suppose que c'est lié.~
+@124 = ~Une affaire de famille
+
+Patricia, la propriétaire de l'Antre des Sept Vaux, pense que les assaillants de Rana étaient liés à l'un des Mages Cagoulés. Je pourrais peut-être demander aux mages eux-mêmes, même si je ne m'attends pas à ce qu'ils soient très coopératifs.~
+@125 = ~Un Mage Cagoulé ? Ils ont leur quartier général en ville, même s'ils ont tendance à être un groupe isolé.~
+@126 = ~Je n'attends pas beaucoup de coopération de leur part, mais c'est un bon point de départ.~
+@127 = ~Y a-t-il un Sorcier Cagoulé en ville dont les initiales sont GD ?~
+@128 = ~Je n'ai rien à vous dire d'aucun sorcier, quelles que soient ses initiales. Ne m'en demandez pas plus.~
+@129 = ~Une affaire de famille
+
+J'ai demandé à Corneil, un Mage Cagoulé du bâtiment du Conseil des six, s'il savait qui pourrait être le mystérieux GD. Évidemment, il ne s'est pas montré très coopératif.~
+@130 = ~Pour répondre avec une telle véhémence... il sait quelque chose, <CHARNAME>. J'en suis presque certaine. Mais s'il refuse de parler... l'idée de fouiller Athkatla maison par maison ne me réjouit pas.~
+@131 = ~Je suis très occupé, citoyen. Laissez-moi tranquille.~ ~Je suis très occupé, citoyenne. Laissez-moi tranquille.~
+@132 = ~Je n'ai pas pu m'empêcher d'entendre votre question, mon seigneur. Je suppose que vous avez un... grief contre ce Mage Cagoulé ?~ ~Je n'ai pas pu m'empêcher d'entendre votre question, ma dame Je suppose que vous avez un... grief contre ce Mage Cagoulé ?~[solf02]
+@133 = ~À en juger par le mot qu'il vous a laissé, il semblerait que oui.~
+@134 = ~Est-ce que ça change grand-chose ?~
+@135 = ~On pourrait le dire comme ça.~
+@136 = ~Oh non. Je suis sûr que ce problème peut être réglé.~
+@137 = ~Pouvez-vous me dire qui il est ?~
+@138 = ~C'est vrai, même si je doute que vos sentiments pour cet homme soient plus cléments que les miens. La plupart des gens apprennent à éviter de lui rendre service; il a le don d'exploiter ses bienfaiteurs, si vous voyez ce que je veux dire.~
+@139 = ~Eh bien, alors. Ça simplifie les choses. Qu'il se soit fait un nouvel ennemi n'est pas surprenant... la plupart des gens apprennent à éviter de lui rendre service ; La plupart des gens apprennent à éviter de lui rendre service; il a le don d'exploiter ses bienfaiteurs, si vous voyez ce que je veux dire.~
+@140 = ~La plupart des gens honnêtes apprennent à éviter de lui rendre service. La plupart des gens apprennent à éviter de lui rendre service; il a le don d'exploiter ses bienfaiteurs, si vous voyez ce que je veux dire.~
+@141 = ~Il s'appelle Gelion Deymiare. La plupart des gens honnêtes apprennent à éviter de lui rendre service ; La plupart des gens apprennent à éviter de lui rendre service; il a le don d'exploiter ses bienfaiteurs, si vous voyez ce que je veux dire.~
+@142 = ~L'ego de Gelion surpasse peut-être ses talents, mais il n'en reste pas moins un prestidigitateur à ne pas prendre à la légère. Cependant, peu de gens parmi les Mages Cagoulés  pleureraient sa disparition, si pouviez vous occuper de lui... définitivement.~
+@143 = ~Quel genre de services les gens apprennent-ils à ne pas lui rendre ?~
+@144 = ~Peu de gens pleureraient sa disparition... y compris vous, je suppose ?.~
+@145 = ~Pensez-vous que je devrai m'occuper de lui définitivement ?~
+@146 = ~Je ne m'attendrais pas à ce que des Mages Cagoulés soient désireux de me parler.~
+@147 = ~Je ne sais rien de tout cela, bien sûr.~
+@148 = ~Surtout moi.~
+@149 = ~Quelqu'un devra le savoir, tôt ou tard.~
+@150 = ~Assez parlé. Je ne devrais pas aborder ce sujet avec des étrangers, mais comme je l'ai dit, rares sont ceux parmi nous qui le pleureraient.~
+@151 = ~Je peux vous montrer sa maison, si vous le souhaitez.~
+@152 = ~J'apprécierais.~
+@153 = ~Je ne suis pas prêt. Plus tard, peut-être.~ ~Je ne suis pas prête. Plus tard, peut-être.~
+@154 = ~Très bien.~
+@155 = ~Une affaire de famille
+
+Phedra, une sorcière encapuchonnée qui a entendu ma brève conversation avec Corneil, s'est montrée plus serviable. GD est apparemment Gelion Deymiare, un conjurateur assez talentueux. Phedra est disposée à m'emmener chez lui à Athkatla. Elle semble également lui en vouloir.~
+@156 = ~Je ne promets pas d'être encore disponible.~
+@157 = ~Je ne m'attendais pas à vous revoir si tôt.~ [solf02]
+@158 = ~Pouvez-vous m’amener chez lui maintenant ?~
+@159 = ~Je réfléchis encore à votre proposition.~
+@160 = ~Vraiment ? Ne tardez pas trop.~
+@161 = ~Si je ne me trompe pas, Gelion devrait être à l’étage. Revenez-me parler une fois que vois aurez réalisé ce que vous êtes venu faire.~ [solf01]
+@162 = ~Prenez votre temps. J'espère qu'il ne remarquera rien.~ [solf01]
+@163 = ~Vous avez commis une terrible erreur en vous immisçant ici, mon garçon. Que venez-vous faire ici ?~ ~Vous avez commis une terrible erreur en vous immisçant ici, ma fille. Que venez-vous faire ici ?~
+@164 = ~Je veux que vous cessiez de harceler les Jysstev.~
+@165 = ~J'ai l'intention de vous tuer, bien sûr.~
+@166 = ~Je suis désolé, je m'en vais.~ ~Je suis désolée, je m'en vais.~
+@167 = ~J'aurais dû m'attendre à ce qu'ils deviennent si audacieux. Je m'occuperai de vous d'abord, puis de vos maîtres.~
+@168 = ~Une affaire de famille
+
+J'ai tué le sorcier Gelion Deymiare. Ce qu'il souhaitait faire aux Jysstev reste un mystère, même s'il ne les dérangera plus.~
+@169 = ~Jysstev et sa catin vous ont envoyé, n'est-ce pas ?~
+@170 = ~Attendez un instant... Jysstev et sa catin vous ont envoyé, n'est-ce pas ?~
+@171 = ~Vous ne pouvez pas vouloir laisser ce travail à moitié terminé.~ [solf02]
+@172 = ~Il est mort, alors ? Oui... oui, j'imagine qu'autrement, il vous aurait suivi en bas, furieux. Eh bien, cela fait un rival de moins à me faire du souci.~ [solf02]
+@173 = ~Venez, je vous ramène au Quartier du Gouvernement. Nous n'en reparlerons plus.~
+@174 = ~Ce fut un plaisir de travailler avec vous, <CHARNAME>. Pardonnez-moi si je me fais discrète.~ [solf01]
+@175 = ~Une affaire de famille
+
+Phedra a suivi son propre chemin, et je doute de la revoir. Il ne me reste plus qu'à informer les Jysstev de mes résultats.~
+@176 = ~Je ne regrette pas que ce soit terminé. Nous devrions nous dépêcher de rejoindre le domaine des Jysstev. Je suis sûr que Rana et Quentin voudront savoir ce qui s'est passé.~
+@177 = ~Avez-vous appris quelque chose ?~
+@178 = ~Oui, nous en avons appris. Un sorcier à capuche nommé Gelion Deymiare était derrière l'attaque. Ce qu'il vous voulait, cependant, je ne saurais le dire.~
+@179 = ~Quand il s'agit des mages, qui le peut ? Il est... mort maintenant, j'espère ?~
+@180 = ~Oui.~
+@181 = ~Vous êtes de retour. Avec de bonnes nouvelles, j'espère ?~
+@182 = ~Assez bonnes, oui. Un mage cagoulé nommé Gelion Deymiare était derrière l'attaque. Ce qu'il vous voulait, cependant, je ne saurais le dire.~
+@183 = ~J'espère que vous n’étiez pas contre une fin violente.~
+@184 = ~Le nom de Gelion Deymiare vous dit quelque chose ?~
+@185 = ~C'était un mage cagoulé. Ce qu'il vous voulait, je n'en suis pas certain.~ ~C'était un mage cagoulé. Ce qu'il vous voulait, je n'en suis pas certaine.~
+@186 = ~Non... non, pas du tout.~
+@187 = ~Gelion Deymiare... Gelion Deymiare... N-Non, ça ne me dit rien. Il est mort maintenant, j'espère ? Non... bien sûr qu’il l’est.~
+@188 = ~Qui peut l’affirmer avec certitude ? Mais il est mort maintenant, j’espère ? Non... bien sûr qu’il l’est.~
+@189 = ~Des solutions définitives sont généralement nécessaires pour ce genre de problèmes. Je suis sûre que nous pourrons vous dédommager convenablement pour les complications, <CHARNAME>.~
+@190 = ~Ces derniers jours ont été éprouvants pour nous tous. Le majordome pourra vous raccompagner quand vous serez prêt à partir.~
+@191 = ~Une affaire de famille
+
+Les Jysstev sont ravis d'apprendre que Gelion Deymiare n'est plus, même s'ils n'ont pas été très clairs sur les raisons de son harcèlement. Il est possible qu'ils l'ignorent. Je pourrais bien un jour découvrir la vérité sur ce complot, même si ce jour est peut-être encore très lointain.~
+@192 = ~Il n'y a plus rien à dire, <CHARNAME>. Vous en savez peut-être plus que nous maintenant.~
+@193 = ~Je vous ai dit tout ce que je sais, mon seigneur. Bonne chance.~ ~Je vous ai dit tout ce que je sais, ma dame. Bonne chance.~
+@194 = ~Votre affaire concerne mon cousin, roturier, pas moi.~ ~Votre affaire concerne mon cousin, roturière, pas moi.~
+@195 = ~Mon Dieu, vous devez être les aventuriers que Rana et Quentin ont engagés... c'est très étrange.~
+@196 = ~Oh ! Je ne savais pas que Dame Rana avait de la compagnie. Excusez-moi.~
+@197 = ~Je suis ici pour parler à Rana et Quentin Jysstev.~
+@198 = ~Oui, vous comptez les aider pour un résoudre un problème quelconque, je suppose. Vous êtes attendu.~
+@199 = ~Je vous remercie pour votre aide, mon seigneur. L'intrigue n'est pas vraiment mon domaine.~ ~Je vous remercie pour votre aide, ma dame. L'intrigue n'est pas vraiment mon domaine.~ [rh#is106]
+@200 = ~J'aurais peut-être préféré des réponses plus... concrètes, mais je sais aussi bien que quiconque qu'Athkatla en fournit rarement.~
+@201 = ~Oui, je l'ai bien remarqué aussi.~
+@202 = ~Au moins, ta sœur devrait être en sécurité maintenant.~
+@203 = ~Les réponses finiront par faire surface, j'en suis sûre. C'est généralement le cas.~
+@204 = ~Vous comptez retourner à la Rose Écarlate maintenant ?~
+@205 = ~Je le crois.~
+@206 = ~Et loués soient les dieux pour ça.~
+@207 = ~Oui. On ne peut qu'attendre et observer, j’imagine.~
+@208 = ~Je n'ai pas encore tout à fait décidé.~
+@209 = ~Puis-je te demander ce qui t’amène en Amn, <CHARNAME> ? Je ne m'attendais pas à te  trouver si loin au sud, et... je te connais suffisamment pour soupçonner qu'il ne s'agit pas d'une simple visite de courtoisie.~
+@210 = ~Je suis certain que tu as remarqué l'absence d'Imoen. Son absence n'est pas volontaire.~ ~Je suis certaine que tu as remarqué l'absence d'Imoen. Son absence n'est pas volontaire.~
+@211 = ~J'ai mes propres griefs contre les mages cagoulés. Ils ont arrêté Imoen, ainsi que le sorcier qui nous a capturés.~
+@212 = ~Je traque un mage nommé Irenicus. Ses sbires m'ont kidnappé à la Porte de Baldur.~
+@213 = ~C'est une longue histoire, mais un mage nommé Irenicus a volé mon âme.~
+@214 = ~J'essaie d'aider les elfes de Suldanessellar. Ils sont menacés par un puissant sorcier.~
+@215 = ~A moins que je ne me trompe, tu sembles avoir des affaires urgentes en ville. Puis-je te  demander de quelle nature elles sont ?~
+@216 = ~L'aide est difficile à trouver à Athkatla, et j'essaie de sauver une vieille amie.~
+@217 = ~J'ai moi aussi des griefs contre les mages cagoulés. Ils ont arrêté une amie, ainsi que le mage qui nous a capturés.~
+@218 = ~Oh. Je me demandais pourquoi elle n'était pas avec toi, cependant... J'espérais que l'explication ne serait pas si sombre.~
+@219 = ~Je vois. Si votre mage maléfique ressemble à celui de ma sœur, cela semble être une cause qui mérite d'être défendue.~
+@220 = ~Je... je vois. Je ne savais pas que de telles choses étaient possibles.~
+@221 = ~Je ne peux pas dire que je connaisse grand-chose de la cité elfique, mais cela semble être une cause qui mérite d'être défendue.~
+@222 = ~Je suis désolée de l'apprendre, <CHARNAME>.~
+@223 = ~Si tu souhaites que je continue à t’accompagner, je n'ai aucune autre obligation immédiate pour le moment, et ta quête me semble aussi urgente que n'importe quelle autre. Je serais ravie de t’aider.~
+@224 = ~Tu n’as pas besoin de demander l’autorisation à ton ordre d'abord cette fois-ci ?~
+@225 = ~Tu n’as pas d'ordre à qui répondre ?~
+@226 = ~Arrête d'être si formelle. Tu devrais savoir maintenant que j'apprécierais ta compagnie.~
+@227 = ~J'apprécierais certainement ta compagnie.~
+@228 = ~Pour un temps, peut-être. Je ne te promets pas que ça durera.~
+@229 = ~Je pense qu'il serait préférable que nous nous séparions.~
+@230 = ~Je ne suis plus écuyère, <CHARNAME>. La Rose Écarlate offre à ses membres une grande liberté.~
+@231 = ~Dans ce cas, j'apprécierais beaucoup ta compagnie.~
+@232 = ~Je vois. On verra bien si ça marche cette fois, je suppose.~
+@233 = ~Oui, la Rose Écarlate. Elle offre cependant à ses membres une certaine liberté pour choisir leurs propres missions.~
+@234 = ~Dans ce cas, j'apprécierais beaucoup votre compagnie.~
+@235 = ~Je vois. On verra bien si ça marche, je suppose.~
+@236 = ~Oui, mais le temps peut changer les choses. Je suis contente que ce ne soit pas le cas ici.~
+@237 = ~Je suis contente de l'entendre.~
+@238 = ~Je n'en demanderais pas plus.~
+@239 = ~Si tu changes d'avis, j'ai l'intention d'aller voir ma sœur à l’Antre des Sept Vaux. Tu pourrais peut-être m'y retrouver, au moins pour un temps.~
+
+/* ------------ *
+ *  rh#isr.baf  *
+ * ------------ */
+@251  = ~Tu ferais une chose pareille !?~

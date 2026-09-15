@@ -142,31 +142,6 @@ ACTION_IF (is_eet = 0) BEGIN
 END
 
 
-/* ------------- *
- *  Fate Spirit  *
- * ------------- */
-ACTION_IF is_eet BEGIN
-	INCLUDE ~EET/other/EET_functions.tph~	// functions from EET mod
-	LAF ~EET_NPC_TRANSITION~
-		INT_VAR
-			type = 2						// NPC is summon-able if met before
-			clean_ToB = 1
-		STR_VAR
-			dv = "rh#Isra2"					// death variable of your NPC
-			override_SoA = "RH#ISR"			// override script of your NPC (SoA)
-			override_ToB = "RH#IS25"		// override script of your NPC (ToB)
-			dialog_ToB = "RH#IS25"			// joining dialogue for ToB
-			traFile = EVAL "isra_bg2/translations/%LANGUAGE%/rh#is25.tra"
-			string = "@1"					//Bring me Isra, the Sunite cavalier.
-			stringPosDV = "Jaheira"
-			clean_ToB_DV = "rh#isra"
-	END
-END ELSE BEGIN
-	INCLUDE ~%MOD_FOLDER%/lib/gw_dlg_functions.tpa~
-	COMPILE EVALUATE_BUFFER ~isra_bg2/dialogue/rh#fatesp.d~ USING ~isra_bg2/translations/%LANGUAGE%/rh#is25.tra~
-END
-
-
 /* ----------------------------------------- *
  *  Installing BG2:EE dialogues and scripts  *
  * ----------------------------------------- */
@@ -278,6 +253,33 @@ COPY ~isra_bg2/creatures/rh#isr.cre~  ~override/rh#isr.cre~
 	END
 	ADD_CRE_ITEM ~rh#isrng~ #0 #0 #0 ~NONE~ ~lring~
 BUT_ONLY
+
+
+/* ------------- *
+ *  Fate Spirit  *
+ * ------------- */
+ACTION_IF is_eet BEGIN
+	INCLUDE ~EET/other/EET_functions.tph~	// functions from EET mod
+	LAF ~EET_NPC_TRANSITION~
+		INT_VAR
+			type = 2						// NPC is summon-able if met before
+			default_ToB = 1					//controls if NPC should be spawnable in ToB when the game has been started in ToB (no by default - 0)
+			clean_ToB = 1
+		STR_VAR
+			dv = "rh#Isra2"					// death variable of your NPC
+			override_SoA = "RH#ISR"			// override script of your NPC (SoA)
+			override_ToB = "RH#IS25"		// override script of your NPC (ToB)
+			dialog_ToB = "RH#IS25"			// joining dialogue for ToB
+			cre_ToB = "rh#is25"
+			traFile = EVAL "isra_bg2/translations/%LANGUAGE%/rh#is25.tra"
+			string = "@1"					//Bring me Isra, the Sunite cavalier.
+			stringPosDV = "Jaheira"
+			clean_ToB_DV = "rh#isra"
+	END
+END ELSE BEGIN
+	INCLUDE ~%MOD_FOLDER%/lib/gw_dlg_functions.tpa~
+	COMPILE EVALUATE_BUFFER ~isra_bg2/dialogue/rh#fatesp.d~ USING ~isra_bg2/translations/%LANGUAGE%/rh#is25.tra~
+END
 
 // Alia Ghadir
 COPY_EXISTING ~sartem01.cre~  ~override/rh#alia.cre~
